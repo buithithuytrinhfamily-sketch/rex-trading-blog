@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WL6P2VP6P9"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WL6P2VP6P9');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Build a Trading Computer That Does Not Cost You a Session, REX Trading Signal</title>
+<meta name="description" content="How to build a trading computer, ordered by what actually fails. The average US power interruption ran 201 minutes in 2025, and fifteen minutes of battery covers 7.5 per cent of it.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Build a Trading Computer That Does Not Cost You a Session">
+<meta property="og:description" content="How to build a trading computer, ordered by what actually fails. The average US power interruption ran 201 minutes in 2025, and fifteen minutes of battery covers 7.5 per cent of it.">
+<meta property="og:url" content="https://rextradingsignal.com/how-to-build-a-trading-computer.html">
+<meta property="og:image" content="https://rextradingsignal.com/assets/hero/how-to-build-a-trading-computer.png">
+<link rel="canonical" href="https://rextradingsignal.com/how-to-build-a-trading-computer.html">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+ :root{
+ --paper:#fdf6f2;
+ --sand:#f8e9e4;
+ --sand-2:#f0d6cd;
+ --ink:#23120f;
+ --muted:#85655e;
+ --gold:#d6262c;
+ --gold-deep:#a31b20;
+ --loss:#a3181d;
+ --win:#3f8557;
+ --hairline:rgba(163,27,32,.20);
+ --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ --mono:"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+ }
+ html{scroll-behavior:smooth}
+ body{background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.7;margin:0}
+ a{color:var(--gold-deep);text-decoration:none}
+ a:hover{text-decoration:underline}
+ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+ .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+ .topbar{position:sticky;top:0;z-index:20;background:rgba(35,18,15,.97);backdrop-filter:blur(8px)}
+ .topbar .wrap{display:flex;align-items:center;gap:28px;height:64px}
+ .wordmark{font-family:var(--sans);font-weight:800;font-size:1.05rem;letter-spacing:.22em;color:#faf1ee}
+ .wordmark b{color:var(--gold)}
+ .wordmark:hover{text-decoration:none}
+ nav.menu{display:flex;gap:22px;margin-left:auto;font-family:var(--sans);font-size:.82rem;letter-spacing:.08em}
+ nav.menu a{color:#c9a29b;text-transform:uppercase}
+ nav.menu a[aria-current]{color:#faf1ee}
+ .tg-btn{font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--gold);padding:9px 16px;border-radius:3px;white-space:nowrap}
+ .tg-btn:hover{text-decoration:none;background:var(--gold-deep)}
+ .ticker{border-bottom:1px solid var(--hairline);background:var(--sand);font-family:var(--mono);font-size:.72rem;color:var(--muted);overflow-x:auto;white-space:nowrap}
+ .ticker .wrap{display:flex;gap:34px;padding:8px 24px}
+ .ticker span b{color:var(--ink);font-weight:500}
+ .up{color:var(--win);font-style:normal} .dn{color:var(--loss);font-style:normal}
+ .hero{padding:76px 0 64px;border-bottom:1px solid var(--hairline);
+ background:
+ radial-gradient(900px 480px at 85% 0%, rgba(214,38,44,.12), transparent 62%),
+ radial-gradient(700px 380px at -5% 100%, rgba(214,38,44,.06), transparent 60%),
+ var(--paper);}
+ .hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center}
+ .eyebrow{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 22px}
+ .hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;font-weight:600;margin:0;max-width:19ch;text-wrap:balance}
+ .hero h1 .q{color:var(--gold-deep)}
+ .hero p.standfirst{font-size:1.12rem;color:var(--muted);max-width:52ch;margin:26px 0 0}
+ .byline{display:flex;align-items:center;gap:12px;margin-top:32px;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+ .byline b{color:var(--ink);font-weight:600}
+ .portrait{justify-self:end;text-align:center}
+ .portrait img{width:260px;height:260px;object-fit:cover;border-radius:50%;border:4px solid #fff;
+ box-shadow:0 0 0 1px var(--hairline),0 18px 44px rgba(163,27,32,.22);display:block;margin:0 auto}
+ .portrait .cap{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:14px}
+ .portrait .cap b{color:var(--ink)}
+ @media (max-width:820px){
+ .hero .wrap{grid-template-columns:1fr;gap:40px}
+ .portrait{justify-self:start;text-align:left}
+ .portrait img{margin:0}
+ }
+ .fade{opacity:0;transform:translateY(14px);animation:rise .7s ease forwards}
+ .fade.d1{animation-delay:.12s}.fade.d2{animation-delay:.24s}.fade.d3{animation-delay:.36s}
+ @keyframes rise{to{opacity:1;transform:none}}
+ @media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+ .rules{border-bottom:1px solid var(--hairline);background:var(--sand)}
+ .rules .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hairline);padding:0}
+ .rule{background:var(--sand);padding:28px 26px}
+ .rule .no{font-family:var(--mono);font-size:.72rem;color:var(--gold-deep);letter-spacing:.14em}
+ .rule h3{font-family:var(--sans);font-size:1rem;font-weight:700;margin:10px 0 8px;letter-spacing:.01em}
+ .rule p{font-size:.92rem;color:var(--muted);margin:0;line-height:1.6}
+ @media (max-width:760px){.rules .wrap{grid-template-columns:1fr}}
+ .article{padding:72px 0 40px}
+ .article .body{max-width:65ch;margin:0 auto}
+ .article h2{font-size:1.5rem;font-weight:600;margin:60px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--hairline);text-wrap:balance}
+ .article h2:first-child{margin-top:0}
+ .article p{margin:0 0 1.15em}
+ .article p.big{font-size:1.16rem}
+ .article strong{color:var(--ink);font-weight:700}
+ .key{color:var(--gold-deep);font-style:normal;font-weight:700}
+ .pull{border-left:3px solid var(--gold);padding:6px 0 6px 24px;margin:34px 0;font-size:1.28rem;line-height:1.5;color:var(--ink);font-weight:500;text-wrap:balance}
+ .article h3{font-family:var(--sans);font-size:1.08rem;font-weight:700;margin:36px 0 10px;letter-spacing:.01em;color:var(--ink)}
+ .article h3 + p{margin-top:0}
+ .article ol,.article ul{margin:0 0 1.15em;padding-left:1.4em}
+ .article li{margin:0 0 .55em;padding-left:.2em}
+ .article li::marker{color:var(--gold-deep)}
+ .article blockquote{border-left:3px solid var(--gold);margin:30px 0;padding:4px 0 4px 22px;font-style:italic;color:var(--ink)}
+ .article figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--sand-2)}
+ .cta{border-top:1px solid var(--hairline);background:
+ radial-gradient(700px 320px at 50% 130%, rgba(214,38,44,.28), transparent 65%), var(--ink);color:#faf1ee}
+ .cta .wrap{padding:72px 24px;text-align:center}
+ .cta h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:600;margin:0 auto 14px;max-width:24ch;text-wrap:balance}
+ .cta p{color:#d4aca6;max-width:46ch;margin:0 auto 30px}
+ .cta .tg-btn{font-size:.9rem;padding:14px 26px}
+ .cta .sub{display:block;font-family:var(--sans);font-size:.76rem;color:#ab837d;margin-top:16px}
+ .more{padding:70px 0;background:var(--paper)}
+ .more .label{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 26px}
+ .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+ .card{background:#fff;border:1px solid var(--sand-2);border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,box-shadow .2s;color:var(--ink)}
+ .card:hover{border-color:var(--gold);box-shadow:0 8px 24px rgba(163,27,32,.10);text-decoration:none}
+ .card .tag{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+ .card .tag.loss{color:var(--loss)} .card .tag.win{color:var(--win)}
+ .card h3{font-size:1.12rem;font-weight:600;margin:0;line-height:1.35;text-wrap:balance}
+ .card p{font-size:.9rem;color:var(--muted);margin:0;line-height:1.6;font-family:var(--sans)}
+ .card .read{margin-top:auto;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep)}
+ @media (max-width:760px){.grid3{grid-template-columns:1fr}}
+ footer{background:var(--ink);color:#d4aca6}
+ footer .wrap{padding:44px 24px;display:grid;gap:18px}
+ footer .brand{font-family:var(--sans);font-weight:800;letter-spacing:.22em;font-size:.9rem;color:#faf1ee}
+ footer .brand b{color:var(--gold)}
+ footer p{font-family:var(--sans);font-size:.76rem;line-height:1.7;max-width:88ch;margin:0}
+ footer p strong{color:#faf1ee}
+ footer .fine{color:#97726b}
+
+ /* Bảng nhỏ xin email trước khi sang Telegram, 07/08/2026 theo yêu cầu chị Trinh. */
+ .tgate{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,10,9,.72)}
+ .tgate[open]{display:flex}
+ .tgate__card{position:relative;width:100%;max-width:430px;background:var(--paper);color:var(--ink);border:1px solid var(--sand-2);border-radius:8px;padding:30px 28px 26px;box-shadow:0 24px 60px rgba(0,0,0,.45);text-align:left}
+ .tgate__x{position:absolute;top:9px;right:11px;width:32px;height:32px;font:400 24px/1 var(--sans);color:var(--muted);background:none;border:0;cursor:pointer;border-radius:4px}
+ .tgate__x:hover{background:var(--sand)}
+ .tgate__k{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 8px}
+ .tgate__h{font-family:var(--serif);font-size:1.28rem;line-height:1.3;font-weight:600;margin:0 0 8px}
+ .tgate__s{font-family:var(--sans);font-size:.86rem;line-height:1.5;color:var(--muted);margin:0 0 18px}
+ .tgate input[type=email]{width:100%;box-sizing:border-box;padding:13px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--sand-2);border-radius:4px;margin:0 0 10px}
+ .tgate input[type=email]:focus{outline:3px solid var(--gold);outline-offset:1px}
+ .tgate button[type=submit]{width:100%;padding:14px 18px;font-family:var(--sans);font-size:.95rem;font-weight:700;color:#fff;background:var(--gold);border:0;border-radius:4px;cursor:pointer}
+ .tgate button[type=submit]:hover{background:var(--gold-deep)}
+ .tgate button[type=submit][disabled]{opacity:.6;cursor:default}
+ .tgate__hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+ .tgate__msg{font-family:var(--sans);font-size:.82rem;margin:10px 0 0;min-height:1em;color:var(--gold-deep)}
+ .tgate__msg.bad{color:var(--loss)}
+ .tgate__note{font-family:var(--sans);font-size:.72rem;line-height:1.55;color:var(--muted);margin:14px 0 0}
+ .tgate__skip{display:block;width:100%;margin:12px 0 0;padding:4px;font-family:var(--sans);font-size:.78rem;color:var(--muted);background:none;border:0;text-decoration:underline;cursor:pointer}
+ .article .body code{overflow-wrap:anywhere;word-break:break-word}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Build a Trading Computer That Does Not Cost You a Session", "description": "How to build a trading computer, ordered by what actually fails. The average US power interruption ran 201 minutes in 2025, and fifteen minutes of battery covers 7.5 per cent of it.", "image": "https://rextradingsignal.com/assets/hero/how-to-build-a-trading-computer.png", "author": {"@type": "Person", "name": "Rex", "url": "https://rextradingsignal.com/about.html"}, "publisher": {"@type": "Organization", "name": "REX Trading Signal", "logo": {"@type": "ImageObject", "url": "https://rextradingsignal.com/avatar.jpg"}}, "datePublished": "2026-12-07", "dateModified": "2026-12-07", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://rextradingsignal.com/how-to-build-a-trading-computer.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rextradingsignal.com/"}, {"@type": "ListItem", "position": 2, "name": "How to Build a Trading Computer That Does Not Cost You a Session", "item": "https://rextradingsignal.com/how-to-build-a-trading-computer.html"}]}</script>
+<link rel="stylesheet" href="/assets/reading.css">
+<link rel="stylesheet" href="/assets/portal.css">
+<link rel="stylesheet" href="/assets/about.css"></head>
+<body>
+
+<header class="portal-header"><div class="portal-shell portal-masthead"><a class="portal-logo" href="/" aria-label="REX Trading Signal home">RE<span>X</span><small>TRADING SIGNAL</small></a><p class="portal-tagline">Learn the process. Protect your capital.</p><div class="portal-actions"><a href="/my-learning/">My learning</a><a class="rex-button" href="https://t.me/+CR21qcOU0QI4ZDg9">Join free on Telegram</a></div></div><div class="portal-shell portal-nav-control"><button class="portal-menu-toggle" aria-controls="rex-primary-nav" aria-expanded="false" hidden>Browse sections <span aria-hidden="true">☰</span></button></div><nav id="rex-primary-nav" class="portal-shell portal-nav" aria-label="Main navigation"><a href="/">Home</a><details><summary>Markets</summary><div class="portal-submenu"><a href="/markets/">Market overview</a><a href="/markets/forex/">Forex snapshot</a><a href="/markets/currency-strength/">Currency strength</a><a href="/markets/volatility/">Currency volatility</a><a href="/markets/movers/">Top movers</a><a href="/markets/heatmap/">Forex heatmap</a><a href="/markets/crypto/">Crypto snapshot</a><a href="/markets/crypto-strength/">Crypto strength</a><a href="/markets/crypto-volatility/">Crypto volatility</a><a href="/markets/crypto-heatmap/">Crypto heatmap</a></div></details><details><summary>Trading</summary><div class="portal-submenu"><a href="/trading/">All trading articles</a><a href="/trading/trade-ideas/">Trade ideas</a><a href="/trading/technical-analysis/">Technical analysis</a><a href="/trading/psychology/">Psychology</a><a href="/trading/systems/">Trading systems</a><a href="/crypto/guides/">Crypto guides</a></div></details><details><summary>Learn Forex</summary><div class="portal-submenu"><a href="/learn/forex/">Forex &amp; gold academy</a><a href="/glossary/">Forex glossary</a><a href="/quizzes/">Forex quizzes</a><a href="/my-learning/">My learning</a></div></details><details><summary>Learn Crypto</summary><div class="portal-submenu"><a href="/learn/crypto/">Crypto academy</a><a href="/crypto/glossary/">Crypto glossary</a><a href="/crypto/quizzes/">Crypto quizzes</a><a href="/crypto/guides/">Crypto guides</a></div></details><details><summary>Tools</summary><div class="portal-submenu"><a href="/tools/">All tools</a><a href="/tools/position-size/">Position size</a><a href="/tools/pip-value/">Pip value</a><a href="/tools/pivot-points/">Pivot points</a><a href="/tools/gain-loss/">Gain &amp; loss</a><a href="/tools/risk-reward/">Risk / reward</a><a href="/tools/currency-converter/">Currency converter</a><a href="/tools/currency-correlation/">Currency correlation</a><a href="/tools/market-hours/">Market hours</a><a href="/tools/risk-on-risk-off/">Risk appetite worksheet</a><a href="/tools/regulators/">Regulator directory</a></div></details><a href="/articles/">Articles</a><a href="/analysis/">Analysis</a><a href="/news/">News</a><a href="/economic-calendar/">Calendar</a><a href="/community/">Community</a><a href="/premium/">Premium</a></nav></header>
+
+<div class="ticker" aria-hidden="true">
+ <div class="wrap">
+ <span>MARKET <b>XAUUSD, GOLD</b></span>
+ <span>FOCUS <b>CAPITAL PROTECTION &middot; DISCIPLINE</b></span>
+ <span>SIGNALS <b>POSTED LIVE ON TELEGRAM</b></span>
+ <span>JOURNAL <b>BUDGET THE TRAINING</b></span>
+ </div>
+</div>
+
+<section class="hero">
+ <div class="wrap">
+ <div>
+  <p class="eyebrow fade">201 minutes is the average outage, 15 minutes is the average battery</p>
+ <h1 class="fade d1">How to Build a <span class="q">Trading Computer</span></h1>
+ <p class="standfirst fade d2">A desk is a single point of failure for a business. Ordered by what actually fails, the shopping list comes out almost backwards from the usual guide, and the public grid data says why.</p>
+ <div class="byline fade d3">
+ <div>By <b>Rex</b> &nbsp;&middot;&nbsp; Equipment and operating risk &nbsp;&middot;&nbsp; 10 min read</div>
+ </div>
+ </div>
+ </div>
+ <figure class="portrait fade d2" style="margin:0">
+ <img src="avatar.jpg" alt="REX Trading Signal logo" width="260" height="260">
+ <figcaption class="cap"><b>Rex</b> &middot; @REXTradingSignal &middot; 11.9K followers</figcaption>
+ </figure>
+ </div>
+</section>
+
+<article class="article">
+ <div class="wrap"><div class="body">
+<p class="big">Search <strong>how to build a trading computer</strong> and you will be handed a parts list: processor, memory, four monitors, a graphics card chosen for the number of screens it can drive. Almost none of it is wrong, and almost none of it is the decision. A trading desk is a single point of failure for a business, and the useful question is not how fast the machine is. It is what happens to an open position when the machine, or the thing it is plugged into, stops. That question has public data behind it, and the data points at a different shopping list.</p>
+
+<figure><img src="/assets/hero/how-to-build-a-trading-computer-chart.png" alt="How to build a trading computer, chart of the minutes the average US customer spent without electricity each year from 2020 to 2025 using EIA Table 11.1 reliability data" style="width:100%;height:auto;border-radius:6px" loading="lazy"><figcaption>How to build a trading computer: the grid behind the desk, measured year by year.</figcaption></figure>
+
+<h2>How to build a trading computer, starting from what actually fails</h2>
+
+<p>The US Energy Information Administration publishes reliability metrics for the distribution system in <a href="https://www.eia.gov/electricity/annual/html/epa_11_01.html" rel="noopener nofollow" target="_blank">Table 11.1</a>. It tracks SAIDI, the minutes of non-momentary interruption the average customer experienced in a year, and SAIFI, the number of those interruptions.</p>
+
+<p>In 2025 the average US customer lost 269.2 minutes of electricity, about four and a half hours, across 1.34 interruptions, each averaging 201 minutes. The year before was far worse at 662.6 minutes, close to eleven hours. Going back: 366.6 minutes in 2023, 333.0 in 2022, 475.8 in 2021, 456.1 in 2020. Strip out major event days, mostly storms, and 2025 settles to 125.3 minutes across 1.08 interruptions.</p>
+
+<p>Two things follow. Power loss is not rare, and when it arrives it is not brief. The 2025 average interruption ran 201 minutes. That is the number to design around, and it is the number most desk setups quietly assume away.</p>
+
+<h2>How often does that actually land on you</h2>
+
+<p>An interruption only costs you something if it happens while you have a position open or a decision to make. So the honest figure is not the annual total, it is the overlap with your screen time.</p>
+
+<p>Assume 1.34 interruptions a year, the EIA figure for 2025, and assume they start at times unrelated to your schedule, spread evenly across the 168 hours in a week. If you trade the London session, roughly three hours a day over five days, you are at the desk for 8.93 per cent of the week. Multiply: 0.12 interruptions a year land in your session, about one every eight years. Trade five hours a day and it becomes one every five years. Trade eight hours a day, five days, and it is 0.32 a year, about one every three years.</p>
+
+<p>Those are arithmetic from stated assumptions rather than a forecast, and the assumption of even spread is the weak one, because storms cluster and sessions do not. But the order of magnitude is what matters. Over a trading career this will happen to you, probably more than once, and it will last around three hours. A business plans for an event like that. It does not need to panic about it.</p>
+
+<h2>What a battery actually buys, and what it does not</h2>
+
+<p>The standard advice is to buy an uninterruptible power supply, and that advice is right. What is usually wrong is the reason given for it.</p>
+
+<p>Put a desk UPS against the 2025 average interruption of 201 minutes. Ten minutes of battery covers 5.0 per cent of it. Fifteen minutes covers 7.5 per cent. Thirty minutes covers 14.9 per cent. A full hour, which is an expensive unit, covers 29.9 per cent.</p>
+
+<p>So a UPS does not keep you trading through an outage. Nothing at desk scale does. What it buys is the few minutes you need to close or hedge what is open, message anyone who needs telling, and shut the machine down cleanly instead of having it die mid-write. That is a genuinely valuable few minutes, and it is a different purchase from the one most people think they are making. Buy it for the orderly exit, size it for the exit, and do not pay for a battery that pretends to be a generator.</p>
+
+<p>The corollary matters more than the box. If the plan for a three hour outage is a battery, there is no plan. The plan is somewhere else: a phone that can reach the broker, the broker's phone dealing number saved before you need it, and for anything automated, a server that is not in your house. We have written separately about <a href="/how-to-use-vps-for-forex-trading.html">using a VPS for forex trading</a>, and this is the argument for one stated in minutes rather than in marketing.</p>
+
+<h2>The spec, ordered by what fails first</h2>
+
+<p>Build the list in failure order rather than benchmark order, and it comes out almost backwards from the usual guide.</p>
+
+<p>Storage first. The drive is the part with a wear mechanism and the part that takes your journal, your platform settings and your records with it. A solid state drive and an automated backup that you have actually restored from once are worth more than any other upgrade on this list. A backup you have never tested is a belief, not a backup.</p>
+
+<p>Memory second. Charting platforms are memory hungry, and the symptom of being short is the machine becoming unresponsive at exactly the moment the market is moving, because that is when every chart is updating. Comfortable headroom here removes a whole category of bad minutes.</p>
+
+<p>Connectivity third. A second path to the internet, usually your phone as a hotspot, tested before you need it, costs almost nothing and covers the most common interruption of all. That is the companion piece to <a href="/what-happens-if-my-internet-goes-out-while-trading.html">what happens when your internet goes out while trading</a>.</p>
+
+<p>Processor fourth, and this is the one people buy first. Retail charting is not a workload that saturates a modern processor, and the delay between your decision and your fill is mostly network distance and broker handling, not computation. A faster chip does not shorten that path.</p>
+
+<p>Monitors last, and honestly. A second screen earns its place by letting you keep the record open beside the chart. A fourth screen mostly gives you more places to find a reason to trade.</p>
+
+<h2>What readers actually say about the spending</h2>
+
+<p>One reader wrote: "I cannot start with that much, I am new to this and I cannot afford it yet." Another: "I entered the market with only 100 dollars, trying to level it up slowly, to control and to learn." A third: "I cannot afford it right now, I will message you when I am ready."</p>
+
+<p>Roughly 151 messages in the inbox mention trading with a small account. That is a keyword count in a message inbox and not a survey, so read it as a sign of who is reading rather than as a statistic about traders. The pattern inside it is consistent though: the people asking about equipment are usually the people who can least afford to get the order wrong.</p>
+
+<p>For them the answer is simple and slightly dull. The reliability items on this list are cheap. The performance items are not. Buy the cheap ones now, run the machine you already own, and let the business pay for the rest later, if it is still here.</p>
+
+<h2>Put it in the accounts before you put it on the desk</h2>
+
+<p>A computer bought for the business is a capital item, not a disappearance of cash. It has a useful life, it depreciates across that life, and the sensible way to judge it is cost per year against what the business does, not the number on the receipt.</p>
+
+<p>A machine bought for a three year life costs a third of its price each year. Spread across a year of trades, that is usually a smaller number than people expect, and it is the number to compare against the cost of one avoidable incident. It belongs in the same ledger as every other operating cost, which is the subject of <a href="/fixed-and-variable-costs-of-a-trading-business.html">fixed and variable costs of a trading business</a>, and it belongs in the plan itself, which is the point of the <a href="/one-page-trading-business-plan-template.html">one page trading business plan</a>.</p>
+
+<p>The budgeting question, how much the whole setup should cost relative to the account, is answered separately in <a href="/how-much-should-i-spend-on-my-trading-setup.html">how much to spend on a trading setup</a>. This article is the other half: given a budget, what to buy first.</p>
+
+<h2>The build, in one list</h2>
+
+<p>Solid state storage with a tested backup. Enough memory that the platform never stalls during news. A tested second internet path. A UPS sized to let you exit and shut down, not to keep trading. A processor that is merely adequate. One extra monitor, for the record rather than for more charts. The broker's phone dealing number written down somewhere that does not need electricity. And, if anything of yours runs unattended, a server that is not in your house.</p>
+
+<p>Nothing on that list makes you a better trader, and no equipment does. What it does is stop a three hour power cut from becoming a trading decision made in a hurry on a phone, which is the actual risk the data describes.</p>
+
+<div style="background:#faf3e2;border:1px solid rgba(199,147,49,.35);border-left:4px solid #c79331;border-radius:8px;padding:22px 24px;margin:34px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"><div style="font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9a6f1e;margin-bottom:8px">Free gold survival sheet</div><p style="margin:0 0 14px;color:#2a2418;font-size:1rem;line-height:1.55">Get the free REX trading business plan, a one page template for running the account like a business, including the operating costs this article describes. One email, no spam, unsubscribe anytime.</p><a href="/business-plan/" style="display:inline-block;background:#c79331;color:#1c1710;text-decoration:none;font-weight:700;font-size:.9rem;padding:11px 22px;border-radius:4px">Get the free business plan &rarr;</a></div>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How much should I spend to build a trading computer?</h3>
+<p>Less than most lists suggest, and in a specific order. Storage, backup, memory and a second internet path are inexpensive and remove the most common failures. Processors and extra monitors are the expensive items and the ones that change least about your results.</p>
+
+<h3>Do I need an uninterruptible power supply?</h3>
+<p>Yes, but for the right reason. Against the 2025 average interruption of 201 minutes, fifteen minutes of battery covers 7.5 per cent. It buys an orderly exit and a clean shutdown, not continued trading.</p>
+
+<h3>Will a faster computer improve my execution?</h3>
+<p>Rarely. The delay between decision and fill is dominated by network distance and broker handling rather than by your processor. A machine that never stalls matters, a machine that benchmarks well does not.</p>
+
+<h3>How many monitors do I actually need?</h3>
+<p>Two is usually enough: one for the chart, one for the written record. Beyond that the returns fall away quickly, and more screens tend to produce more reasons to trade rather than better ones.</p>
+
+<h3>Is a laptop good enough?</h3>
+<p>Often yes, and it has a battery built in, which covers the shutdown problem by default. The trade-offs are screen space and thermal throttling during long sessions, both of which are manageable.</p>
+
+<h3>Should I buy the computer through the business?</h3>
+<p>If you operate as a business, equipment is normally a capital item written off over its useful life rather than a single expense. The treatment depends on where you are, so confirm it with an accountant who knows your jurisdiction.</p>
+
+<p>The figures were produced as follows. The reliability numbers are the US Energy Information Administration's Table 11.1, Reliability Metrics of U.S. Distribution System, read on 7 December 2026 at the page linked above, IEEE any method, all events including major event days: SAIDI of 456.1 minutes in 2020, 475.8 in 2021, 333.0 in 2022, 366.6 in 2023, 662.6 in 2024 and 269.2 in 2025, with SAIFI of 1.34 interruptions and CAIDI of 201 minutes in 2025, and 125.3 minutes across 1.08 interruptions in 2025 excluding major event days. Everything else was calculated here from those figures with the assumptions stated beside each: the session overlap percentages of 8.93, 14.88 and 23.81 per cent of a 168 hour week, the resulting 0.12, 0.20 and 0.32 expected interruptions a year and the one in eight, one in five and one in three year intervals, all assuming interruption start times are independent of your schedule and evenly spread, which clusters of storms plainly violate; and the battery coverage figures of 5.0, 7.5, 14.9 and 29.9 per cent as ten, fifteen, thirty and sixty minutes against the 201 minute average interruption. The depreciation example assumes a three year useful life and straight line treatment. No equipment recommendation here is a product endorsement, no prices are quoted, and no claim is made about what any reader will earn.</p>
+
+<p>REX Trading Signal is free to follow. The business plan above is a one page template rather than a strategy, nothing here promises a profit, and the point of all of it is that you should be able to check the arithmetic yourself.</p>
+
+<p><strong>About the author.</strong> <a href="/about.html">Rex</a> writes REX Trading Signal for people who want to run an account like a business: written rules, known costs, a risk ceiling and a paper trail. He learned this list in the wrong order, buying a third monitor the year before he bought a backup drive, and then losing a month of records to a dying disk on an ordinary Tuesday. This is education and not financial advice, your own circumstances decide what any of this means for you, and no entry, stop or target discussed should be treated as a signal.</p>
+
+</div></div>
+</article>
+
+
+<section class="cta">
+ <div class="wrap">
+ <h2>Buy the backup before the third monitor.</h2>
+ <p>Follow along on Telegram for the daily record, quiet days and losing days included, so you can judge the process instead of a highlight reel.</p>
+ <a class="tg-btn" href="https://t.me/+CR21qcOU0QI4ZDg9">Follow REX Trading Signal &rarr;</a>
+ <span class="sub">Free to follow. No pressure, no countdown, stay as long as it earns your trust.</span>
+ </div>
+</section>
+
+<section class="more">
+ <div class="wrap">
+ <p class="label">More from the journal</p>
+  <div class="grid3">
+<a class="card" href="/how-much-should-i-spend-on-my-trading-setup.html">
+<span class="tag">Business</span>
+<h3>How Much Should I Spend on My Trading Setup</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+<a class="card" href="/what-happens-if-my-internet-goes-out-while-trading.html">
+<span class="tag">Risk</span>
+<h3>What Happens If My Internet Goes Out While Trading</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+<a class="card" href="/how-to-use-vps-for-forex-trading.html">
+<span class="tag">Business</span>
+<h3>How to Use a VPS for Forex Trading</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+</div>
+</section>
+
+<footer>
+ <div class="wrap">
+ <section class="rex-about" aria-label="About REX Trading Signal"><div class="rex-about-inner"><div class="rex-about-head"><a class="rex-about-brand" href="/" translate="no"><img class="rex-about-logo" src="/assets/rex-mark.png" width="104" height="58" alt="REX TRADING SIGNAL" loading="lazy"></a><div class="rex-about-social"><a class="rex-about-social-link" href="https://t.me/rextrading_gold" aria-label="REX Trading Signal on Telegram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.04 15.47 8.7 20.2c.48 0 .69-.21.94-.46l2.25-2.15 4.67 3.42c.86.47 1.47.22 1.7-.79l3.08-14.44c.3-1.26-.46-1.76-1.29-1.45L1.9 9.86c-1.23.48-1.21 1.17-.21 1.48l4.6 1.43 10.68-6.73c.5-.33.96-.15.58.18z"/></svg></a><a class="rex-about-social-link" href="https://www.youtube.com/channel/UCqwjPkS27s3TZf0ruMZQSHw" aria-label="REX Trading Signal on YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.9a3 3 0 0 0-2.12-2.13C19.5 4.25 12 4.25 12 4.25s-7.5 0-9.38.52A3 3 0 0 0 .5 6.9C0 8.79 0 12 0 12s0 3.21.5 5.1a3 3 0 0 0 2.12 2.13c1.88.52 9.38.52 9.38.52s7.5 0 9.38-.52a3 3 0 0 0 2.12-2.13C24 15.21 24 12 24 12s0-3.21-.5-5.1ZM9.6 15.57V8.43L15.82 12 9.6 15.57Z"/></svg></a><a class="rex-about-social-link" href="https://www.instagram.com/rextradingsignalss" aria-label="REX Trading Signal on Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14c-.3.76-.5 1.63-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91a5.88 5.88 0 0 0 1.38 2.13 5.88 5.88 0 0 0 2.13 1.38c.76.3 1.63.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a6.13 6.13 0 0 0 3.51-3.51c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84ZM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4Zm7.85-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44Z"/></svg></a><a class="rex-about-social-link" href="https://www.facebook.com/rextradingsignal" aria-label="REX Trading Signal on Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.12 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a></div></div><p class="rex-about-lead">REX Trading Signal helps new traders run the market like a business instead of a guessing game, in plain words that will not put you to sleep.</p><p class="rex-about-copy">We cover gold, forex and crypto through the numbers any owner would track, costs, risk, written records and a weekly review, in plain language with examples you can copy straight into your own journal. We are also a community of traders who support each other day after day in the market.</p></div></section><p><strong>Risk disclosure.</strong> Trading gold (XAUUSD) and other leveraged products involves substantial risk of loss and is not suitable for every investor. Past performance, including any results shared on this site or on Telegram, does not guarantee future results. Nothing here is financial advice; it is personal experience shared for education. Never trade money you cannot afford to lose.</p>
+ <p class="fine">© 2026 REX Trading Signal · Telegram: @REXTradingSignal · Personal views, for reference only.</p>
+ </div>
+</footer>
+
+
+<script defer src="/assets/track.js"></script>
+<div class="tgate" id="tgate" role="dialog" aria-modal="true" aria-labelledby="tgateH">
+ <div class="tgate__card">
+ <button class="tgate__x" id="tgateX" aria-label="Close">&times;</button>
+ <p class="tgate__k">One step first</p>
+ <h2 class="tgate__h" id="tgateH">Where should we send the trading business plan?</h2>
+ <p class="tgate__s">Leave your email and we will send the free one page plan, then take you straight to the Telegram channel.</p>
+ <form id="tgateF" novalidate>
+ <input id="tgateEmail" type="email" autocomplete="email" required placeholder="you@example.com" aria-label="Email address">
+ <div class="tgate__hp" aria-hidden="true"><input id="tgateHp" type="text" tabindex="-1" autocomplete="off"></div>
+ <button type="submit" id="tgateBtn">Continue to Telegram</button>
+ <p class="tgate__msg" id="tgateMsg" role="status" aria-live="polite"></p>
+ </form>
+ <button class="tgate__skip" id="tgateSkip">No thanks, just take me to the channel</button>
+ <p class="tgate__note">No cost and no obligation. Educational only, not financial advice, and nothing here promises a return. Unsubscribe any time in one click.</p>
+ </div>
+</div>
+<!-- rex-tg-gate -->
+<script>
+/* Bấm link Telegram thì hiện bảng xin email, điền xong mới chuyển sang.
+   Hỏi đúng một lần cho mỗi người, lần sau đi thẳng. */
+(function(){
+  var API = 'https://harcos-dashboard.vercel.app/api/rex-subscribe';
+  var KEY = 'rexTgGate';
+  var g = document.getElementById('tgate');
+  if (!g) return;
+  var f = document.getElementById('tgateF'),
+      inp = document.getElementById('tgateEmail'),
+      btn = document.getElementById('tgateBtn'),
+      msg = document.getElementById('tgateMsg'),
+      hp  = document.getElementById('tgateHp'),
+      dest = null;
+
+  function seen(){ try { return localStorage.getItem(KEY) === '1'; } catch(e){ return false; } }
+  function remember(){ try { localStorage.setItem(KEY,'1'); } catch(e){} }
+  function open(url){ dest = url; g.setAttribute('open',''); setTimeout(function(){ inp.focus(); }, 40); }
+  function close(){ g.removeAttribute('open'); dest = null; }
+  function go(){ var u = dest || 'https://t.me/'; close(); window.location.href = u; }
+
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest ? ev.target.closest('a') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('t.me/') === -1) return;
+    if (seen()) return;                 /* da cho email roi thi di thang */
+    ev.preventDefault();
+    open(h);
+  }, true);
+
+  document.getElementById('tgateX').addEventListener('click', close);
+  document.getElementById('tgateSkip').addEventListener('click', go);
+  g.addEventListener('click', function(ev){ if (ev.target === g) close(); });
+  document.addEventListener('keydown', function(ev){ if (ev.key === 'Escape' && g.hasAttribute('open')) close(); });
+
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var email = (inp.value || '').trim();
+    msg.className = 'tgate__msg';
+    if (!/^[^@\s]+@[^@\s.]+\.[^@\s]{2,}$/.test(email)) {
+      msg.className = 'tgate__msg bad';
+      msg.textContent = 'Please check that email address.';
+      return;
+    }
+    /* bay bot: o an nay nguoi that khong bao gio dien. Khong goi may chu, khong dem. */
+    if ((hp.value || '').trim() !== '') { remember(); go(); return; }
+    var nhan = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    function loi(ly){
+      if (window.gtag) gtag('event', 'lead_form_error', {form: 'rex_telegram_gate', reason: ly});
+      btn.disabled = false; btn.textContent = nhan;
+      msg.className = 'tgate__msg bad';
+      msg.textContent = 'We could not save that just now. Please try again, or use the link below.';
+    }
+    fetch(API, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({email: email, firstName: '', website: (hp.value || '')})
+    }).then(function(r){
+      /* fetch KHONG nem loi khi may chu tra 4xx/5xx, nen phai tu kiem */
+      return r.json().catch(function(){ return {}; }).then(function(j){ return r.ok && j && j.ok === true; });
+    }).then(function(ok){
+      if (!ok) { loi('upstream'); return; }
+      if (window.gtag) gtag('event', 'lead_form_submit', {form: 'rex_telegram_gate'});
+      remember(); go();
+    }).catch(function(){
+      loi('network');
+    });
+  });
+})();
+</script>
+<script defer src="/assets/portal.js"></script>
+</body>
+</html>
