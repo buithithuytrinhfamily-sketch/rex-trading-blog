@@ -32,7 +32,7 @@
 - Forex comparison tables use Frankfurter daily reference rates and must retain effective dates and methodology. Do not relabel them as real-time executable quotes.
 - TradingView's generic screener uses `market: 'crypto'` for crypto pairs, not `crypto_mkt` (which can silently show the wrong market). The asset market-cap display instead uses `screener_type: 'crypto_mkt'` with `displayCurrency: 'USD'` on the same embed script.
 - Learning progress and scores are local-device data, with export/import. No server-side authentication or independent forum exists. Do not add a fake login, claim cloud sync, or label a manual score as live data.
-- Preserve attribution for external data displays. Paid features continue to use the original Kit terms; the portal does not introduce a new billing arrangement.
+- Preserve attribution for external data displays. The only paid product is the VIP signal room. `premium/index.html` (tickets, prices, offers) is edited by hand; the generator must never write it. The old Kit ($9/$29/$49) is retired, do not bring it back.
 
 ## Homepage banner
 - `scripts/build_home_banner.py` builds the three-slide banner and curated Forex (33) / gold (9) paths. It is also called by the portal generator.
