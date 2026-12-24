@@ -14,7 +14,7 @@ COPY=('We cover gold, forex and crypto through the numbers any owner would track
       'and a weekly review, in plain language with examples you can copy straight into your own journal. '
       'We are also a community of traders who support each other day after day in the market.')
 SOCIALS=[('telegram','https://t.me/+9ucAvYILgscxNzk1','REX Trading Signal on Telegram'),
-         ('youtube','https://www.youtube.com/channel/UCqwjPkS27s3TZf0ruMZQSHw','REX Trading Signal on YouTube'),
+         ('youtube','https://www.youtube.com/channel/UC1lia30Cj5vfDS3Nv1b-oqA','REX Trading Signal on YouTube'),
          ('instagram','https://www.instagram.com/rextradingsignalss','REX Trading Signal on Instagram'),
          ('facebook','https://www.facebook.com/rextradingsignal','REX Trading Signal on Facebook')]
 
