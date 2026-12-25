@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script src="/assets/consent.js" data-color="#d62828" data-privacy="/privacy/"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WL6P2VP6P9"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WL6P2VP6P9');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When to Close a Losing Trade, and the Number That Decides It, REX Trading Signal</title>
+<meta name="description" content="When to close a losing trade: cutting at half your stop beats holding it only if under 30 per cent of your eventual winners first dip that far. The arithmetic, shown.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When to Close a Losing Trade">
+<meta property="og:description" content="When to close a losing trade: cutting at half your stop beats holding it only if under 30 per cent of your eventual winners first dip that far. The arithmetic, shown.">
+<meta property="og:url" content="https://rextradingsignal.com/when-to-close-a-losing-trade.html">
+<meta property="og:image" content="https://rextradingsignal.com/assets/hero/when-to-close-a-losing-trade.png">
+<meta property="og:image:alt" content="When to Close a Losing Trade">
+<meta name="twitter:image:alt" content="When to Close a Losing Trade">
+<link rel="canonical" href="https://rextradingsignal.com/when-to-close-a-losing-trade.html">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+ :root{
+ --paper:#fdf6f2;
+ --sand:#f8e9e4;
+ --sand-2:#f0d6cd;
+ --ink:#23120f;
+ --muted:#85655e;
+ --gold:#d6262c;
+ --gold-deep:#a31b20;
+ --loss:#a3181d;
+ --win:#3f8557;
+ --hairline:rgba(163,27,32,.20);
+ --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ --mono:"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+ }
+ html{scroll-behavior:smooth}
+ body{background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.7;margin:0}
+ a{color:var(--gold-deep);text-decoration:none}
+ a:hover{text-decoration:underline}
+ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+ .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+ .topbar{position:sticky;top:0;z-index:20;background:rgba(35,18,15,.97);backdrop-filter:blur(8px)}
+ .topbar .wrap{display:flex;align-items:center;gap:28px;height:64px}
+ .wordmark{font-family:var(--sans);font-weight:800;font-size:1.05rem;letter-spacing:.22em;color:#faf1ee}
+ .wordmark b{color:var(--gold)}
+ .wordmark:hover{text-decoration:none}
+ nav.menu{display:flex;gap:22px;margin-left:auto;font-family:var(--sans);font-size:.82rem;letter-spacing:.08em}
+ nav.menu a{color:#c9a29b;text-transform:uppercase}
+ nav.menu a[aria-current]{color:#faf1ee}
+ .tg-btn{font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--gold);padding:9px 16px;border-radius:3px;white-space:nowrap}
+ .tg-btn:hover{text-decoration:none;background:var(--gold-deep)}
+ .ticker{border-bottom:1px solid var(--hairline);background:var(--sand);font-family:var(--mono);font-size:.72rem;color:var(--muted);overflow-x:auto;white-space:nowrap}
+ .ticker .wrap{display:flex;gap:34px;padding:8px 24px}
+ .ticker span b{color:var(--ink);font-weight:500}
+ .up{color:var(--win);font-style:normal} .dn{color:var(--loss);font-style:normal}
+ .hero{padding:76px 0 64px;border-bottom:1px solid var(--hairline);
+ background:
+ radial-gradient(900px 480px at 85% 0%, rgba(214,38,44,.12), transparent 62%),
+ radial-gradient(700px 380px at -5% 100%, rgba(214,38,44,.06), transparent 60%),
+ var(--paper);}
+ .hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center}
+ .eyebrow{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 22px}
+ .hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;font-weight:600;margin:0;max-width:19ch;text-wrap:balance}
+ .hero h1 .q{color:var(--gold-deep)}
+ .hero p.standfirst{font-size:1.12rem;color:var(--muted);max-width:52ch;margin:26px 0 0}
+ .byline{display:flex;align-items:center;gap:12px;margin-top:32px;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+ .byline b{color:var(--ink);font-weight:600}
+ .portrait{justify-self:end;text-align:center}
+ .portrait img{width:260px;height:260px;object-fit:cover;border-radius:50%;border:4px solid #fff;
+ box-shadow:0 0 0 1px var(--hairline),0 18px 44px rgba(163,27,32,.22);display:block;margin:0 auto}
+ .portrait .cap{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:14px}
+ .portrait .cap b{color:var(--ink)}
+ @media (max-width:820px){
+ .hero .wrap{grid-template-columns:1fr;gap:40px}
+ .portrait{justify-self:start;text-align:left}
+ .portrait img{margin:0}
+ }
+ .fade{opacity:0;transform:translateY(14px);animation:rise .7s ease forwards}
+ .fade.d1{animation-delay:.12s}.fade.d2{animation-delay:.24s}.fade.d3{animation-delay:.36s}
+ @keyframes rise{to{opacity:1;transform:none}}
+ @media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+ .rules{border-bottom:1px solid var(--hairline);background:var(--sand)}
+ .rules .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hairline);padding:0}
+ .rule{background:var(--sand);padding:28px 26px}
+ .rule .no{font-family:var(--mono);font-size:.72rem;color:var(--gold-deep);letter-spacing:.14em}
+ .rule h3{font-family:var(--sans);font-size:1rem;font-weight:700;margin:10px 0 8px;letter-spacing:.01em}
+ .rule p{font-size:.92rem;color:var(--muted);margin:0;line-height:1.6}
+ @media (max-width:760px){.rules .wrap{grid-template-columns:1fr}}
+ .article{padding:72px 0 40px}
+ .article .body{max-width:65ch;margin:0 auto}
+ .article h2{font-size:1.5rem;font-weight:600;margin:60px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--hairline);text-wrap:balance}
+ .article h2:first-child{margin-top:0}
+ .article p{margin:0 0 1.15em}
+ .article p.big{font-size:1.16rem}
+ .article strong{color:var(--ink);font-weight:700}
+ .key{color:var(--gold-deep);font-style:normal;font-weight:700}
+ .pull{border-left:3px solid var(--gold);padding:6px 0 6px 24px;margin:34px 0;font-size:1.28rem;line-height:1.5;color:var(--ink);font-weight:500;text-wrap:balance}
+ .article h3{font-family:var(--sans);font-size:1.08rem;font-weight:700;margin:36px 0 10px;letter-spacing:.01em;color:var(--ink)}
+ .article h3 + p{margin-top:0}
+ .article ol,.article ul{margin:0 0 1.15em;padding-left:1.4em}
+ .article li{margin:0 0 .55em;padding-left:.2em}
+ .article li::marker{color:var(--gold-deep)}
+ .article blockquote{border-left:3px solid var(--gold);margin:30px 0;padding:4px 0 4px 22px;font-style:italic;color:var(--ink)}
+ .article figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--sand-2)}
+ .cta{border-top:1px solid var(--hairline);background:
+ radial-gradient(700px 320px at 50% 130%, rgba(214,38,44,.28), transparent 65%), var(--ink);color:#faf1ee}
+ .cta .wrap{padding:72px 24px;text-align:center}
+ .cta h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:600;margin:0 auto 14px;max-width:24ch;text-wrap:balance}
+ .cta p{color:#d4aca6;max-width:46ch;margin:0 auto 30px}
+ .cta .tg-btn{font-size:.9rem;padding:14px 26px}
+ .cta .sub{display:block;font-family:var(--sans);font-size:.76rem;color:#ab837d;margin-top:16px}
+ .more{padding:70px 0;background:var(--paper)}
+ .more .label{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 26px}
+ .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+ .card{background:#fff;border:1px solid var(--sand-2);border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,box-shadow .2s;color:var(--ink)}
+ .card:hover{border-color:var(--gold);box-shadow:0 8px 24px rgba(163,27,32,.10);text-decoration:none}
+ .card .tag{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+ .card .tag.loss{color:var(--loss)} .card .tag.win{color:var(--win)}
+ .card h3{font-size:1.12rem;font-weight:600;margin:0;line-height:1.35;text-wrap:balance}
+ .card p{font-size:.9rem;color:var(--muted);margin:0;line-height:1.6;font-family:var(--sans)}
+ .card .read{margin-top:auto;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep)}
+ @media (max-width:760px){.grid3{grid-template-columns:1fr}}
+ footer{background:var(--ink);color:#d4aca6}
+ footer .wrap{padding:44px 24px;display:grid;gap:18px}
+ footer .brand{font-family:var(--sans);font-weight:800;letter-spacing:.22em;font-size:.9rem;color:#faf1ee}
+ footer .brand b{color:var(--gold)}
+ footer p{font-family:var(--sans);font-size:.76rem;line-height:1.7;max-width:88ch;margin:0}
+ footer p strong{color:#faf1ee}
+ footer .fine{color:#97726b}
+
+ /* Bảng nhỏ xin email trước khi sang Telegram, 07/08/2026 theo yêu cầu chị Trinh. */
+ .tgate{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,10,9,.72)}
+ .tgate[open]{display:flex}
+ .tgate__card{position:relative;width:100%;max-width:430px;background:var(--paper);color:var(--ink);border:1px solid var(--sand-2);border-radius:8px;padding:30px 28px 26px;box-shadow:0 24px 60px rgba(0,0,0,.45);text-align:left}
+ .tgate__x{position:absolute;top:9px;right:11px;width:32px;height:32px;font:400 24px/1 var(--sans);color:var(--muted);background:none;border:0;cursor:pointer;border-radius:4px}
+ .tgate__x:hover{background:var(--sand)}
+ .tgate__k{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 8px}
+ .tgate__h{font-family:var(--serif);font-size:1.28rem;line-height:1.3;font-weight:600;margin:0 0 8px}
+ .tgate__s{font-family:var(--sans);font-size:.86rem;line-height:1.5;color:var(--muted);margin:0 0 18px}
+ .tgate input[type=email]{width:100%;box-sizing:border-box;padding:13px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--sand-2);border-radius:4px;margin:0 0 10px}
+ .tgate input[type=email]:focus{outline:3px solid var(--gold);outline-offset:1px}
+ .tgate button[type=submit]{width:100%;padding:14px 18px;font-family:var(--sans);font-size:.95rem;font-weight:700;color:#fff;background:var(--gold);border:0;border-radius:4px;cursor:pointer}
+ .tgate button[type=submit]:hover{background:var(--gold-deep)}
+ .tgate button[type=submit][disabled]{opacity:.6;cursor:default}
+ .tgate__hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+ .tgate__msg{font-family:var(--sans);font-size:.82rem;margin:10px 0 0;min-height:1em;color:var(--gold-deep)}
+ .tgate__msg.bad{color:var(--loss)}
+ .tgate__note{font-family:var(--sans);font-size:.72rem;line-height:1.55;color:var(--muted);margin:14px 0 0}
+ .tgate__skip{display:block;width:100%;margin:12px 0 0;padding:4px;font-family:var(--sans);font-size:.78rem;color:var(--muted);background:none;border:0;text-decoration:underline;cursor:pointer}
+ .article .body code{overflow-wrap:anywhere;word-break:break-word}
+.jtable{width:100%;border-collapse:collapse;margin:30px 0;font-family:var(--sans);font-size:.9rem;background:#fff;border:1px solid var(--hairline);border-radius:4px;overflow:hidden}
+.jtable th{background:var(--ink);color:#faf1ee;text-align:left;font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:12px 14px}
+.jtable td{padding:12px 14px;border-top:1px solid var(--sand-2);vertical-align:top;color:var(--ink);line-height:1.5}
+.jtable tr:nth-child(even) td{background:#fffafa}
+.jtable td:first-child{font-weight:600;white-space:nowrap}
+.jtable strong{color:var(--gold-deep)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When to Close a Losing Trade, and the Number That Decides It", "description": "When to close a losing trade: cutting at half your stop beats holding it only if under 30 per cent of your eventual winners first dip that far. The arithmetic, shown.", "image": "https://rextradingsignal.com/assets/hero/when-to-close-a-losing-trade.png", "author": {"@type": "Person", "name": "Rex", "url": "https://rextradingsignal.com/about.html", "sameAs": ["https://www.youtube.com/channel/UC1lia30Cj5vfDS3Nv1b-oqA", "https://www.instagram.com/rextradingsignalss", "https://www.facebook.com/rextradingsignal", "https://t.me/s/REXTradingSignal"]}, "publisher": {"@type": "Organization", "name": "REX Trading Signal", "logo": {"@type": "ImageObject", "url": "https://rextradingsignal.com/avatar.jpg"}}, "datePublished": "2026-12-26", "dateModified": "2026-12-26", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://rextradingsignal.com/when-to-close-a-losing-trade.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rextradingsignal.com/"}, {"@type": "ListItem", "position": 2, "name": "When to Close a Losing Trade", "item": "https://rextradingsignal.com/when-to-close-a-losing-trade.html"}]}</script>
+<link rel="stylesheet" href="/assets/reading.css">
+<link rel="stylesheet" href="/assets/portal.css">
+<link rel="stylesheet" href="/assets/about.css"></head>
+<body>
+
+<header class="portal-header"><div class="portal-shell portal-masthead"><a class="portal-logo" href="/" aria-label="REX Trading Signal home">RE<span>X</span><small>TRADING SIGNAL</small></a><p class="portal-tagline">Learn the process. Protect your capital.</p><div class="portal-actions"><a href="/my-learning/">My learning</a><a class="rex-button" href="https://t.me/+9ucAvYILgscxNzk1">Join free on Telegram</a></div></div><div class="portal-shell portal-nav-control"><button class="portal-menu-toggle" aria-controls="rex-primary-nav" aria-expanded="false" hidden>Browse sections <span aria-hidden="true">☰</span></button></div><nav id="rex-primary-nav" class="portal-shell portal-nav" aria-label="Main navigation"><a href="/">Home</a><details><summary>Markets</summary><div class="portal-submenu"><a href="/markets/">Market overview</a><a href="/markets/forex/">Forex snapshot</a><a href="/markets/currency-strength/">Currency strength</a><a href="/markets/volatility/">Currency volatility</a><a href="/markets/movers/">Top movers</a><a href="/markets/heatmap/">Forex heatmap</a><a href="/markets/crypto/">Crypto snapshot</a><a href="/markets/crypto-strength/">Crypto strength</a><a href="/markets/crypto-volatility/">Crypto volatility</a><a href="/markets/crypto-heatmap/">Crypto heatmap</a></div></details><details><summary>Trading</summary><div class="portal-submenu"><a href="/trading/">All trading articles</a><a href="/trading/trade-ideas/">Trade ideas</a><a href="/trading/technical-analysis/">Technical analysis</a><a href="/trading/psychology/">Psychology</a><a href="/trading/systems/">Trading systems</a><a href="/crypto/guides/">Crypto guides</a></div></details><details><summary>Learn Forex</summary><div class="portal-submenu"><a href="/learn/forex/">Forex &amp; gold academy</a><a href="/glossary/">Forex glossary</a><a href="/quizzes/">Forex quizzes</a><a href="/my-learning/">My learning</a></div></details><details><summary>Learn Crypto</summary><div class="portal-submenu"><a href="/learn/crypto/">Crypto academy</a><a href="/crypto/glossary/">Crypto glossary</a><a href="/crypto/quizzes/">Crypto quizzes</a><a href="/crypto/guides/">Crypto guides</a></div></details><details><summary>Tools</summary><div class="portal-submenu"><a href="/tools/">All tools</a><a href="/tools/position-size/">Position size</a><a href="/tools/pip-value/">Pip value</a><a href="/tools/pivot-points/">Pivot points</a><a href="/tools/gain-loss/">Gain &amp; loss</a><a href="/tools/risk-reward/">Risk / reward</a><a href="/tools/currency-converter/">Currency converter</a><a href="/tools/currency-correlation/">Currency correlation</a><a href="/tools/market-hours/">Market hours</a><a href="/tools/risk-on-risk-off/">Risk appetite worksheet</a><a href="/tools/regulators/">Regulator directory</a></div></details><a href="/articles/">Articles</a><a href="/analysis/">Analysis</a><a href="/news/">News</a><a href="/economic-calendar/">Calendar</a><a href="/community/">Community</a><a href="/premium/">Premium</a></nav></header>
+
+<div class="ticker" aria-hidden="true">
+ <div class="wrap">
+ <span>MARKET <b>XAUUSD, GOLD</b></span>
+ <span>FOCUS <b>CAPITAL PROTECTION &middot; DISCIPLINE</b></span>
+ <span>SIGNALS <b>POSTED LIVE ON TELEGRAM</b></span>
+ <span>JOURNAL <b>KEEP THE PAPER TRAIL</b></span>
+ </div>
+</div>
+
+<section class="hero">
+ <div class="wrap">
+ <div>
+  <p class="eyebrow fade">The only moment you still choose the size of the bill</p>
+ <h1 class="fade d1">When to Close <span class="q">a Losing Trade</span></h1>
+ <p class="standfirst fade d2">Cutting a loser early makes every loss cheaper and forfeits some winners that would have come back. Which effect is bigger is not a matter of temperament, it is one percentage you can compute from your own journal.</p>
+ <div class="byline fade d3">
+ <div>By <b>Rex</b> &nbsp;&middot;&nbsp; Operations &nbsp;&middot;&nbsp; 11 min read</div>
+ <div class="updated" data-seo="updated">Last updated: <time datetime="2026-12-26">26 December 2026</time></div>
+ </div>
+ </div>
+ </div>
+ <figure class="portrait fade d2" style="margin:0">
+ <img src="avatar.jpg" alt="REX Trading Signal logo" width="260" height="260">
+ <figcaption class="cap"><b>Rex</b> &middot; @REXTradingSignal &middot; 11.9K followers</figcaption>
+ </figure>
+ </div>
+</section>
+
+<article class="article">
+ <div class="wrap"><div class="body">
+<p class="big">Every open loss asks the same question, and it asks it loudly. <strong>When to close a losing trade</strong> is the decision that separates a trading business from a hopeful one, because it is the only moment where you still have a choice about the size of the bill. The honest answer is not "always cut quickly" and it is not "let the stop do its job". It is a number, you can compute it from your own records, and almost nobody does.</p>
+
+<aside class="cta-top" style="border:1px solid rgba(199,147,49,.35);border-left:3px solid #c79331;border-radius:6px;background:#faf3e2;padding:14px 18px;margin:22px 0;color:#2a2418;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:.95rem;line-height:1.6"><strong>Running your trading like a business?</strong> Get the free <a href="/business-plan/?nguon=when-to-close-a-losing-trade">one-page trading business plan</a>. Judging a signal service as a business cost? <a href="/premium/?nguon=when-to-close-a-losing-trade">See the VIP room's prices and terms</a>.<br><small>Signals are education, not personal financial advice. Leveraged trading carries a high risk of loss.</small></aside>
+
+<h2>What "when to close a losing trade" is really asking</h2>
+
+<p>Strip away the emotion and the common exits from a position that is under water come down to three. The stop you set in advance takes you out. You close it early, by hand, before the stop. Or you move the stop further away and stop having a plan at all. The third one is not a decision, it is the absence of one, and it is how accounts end. So the live question is a straight choice between the first two.</p>
+
+<p>Other exits exist and this article does not model them: a time stop that closes a trade which has simply stalled, an exit taken because the reason for the entry broke before price reached the stop, a partial close, or a hedge. Each deserves its own rule. The two compared below are the ones the question is almost always actually about.</p>
+
+<p>That choice sounds like a matter of temperament. It is not. It is an arithmetic trade off with two sides, and both sides are real. Cutting early makes every loser cheaper. Cutting early also closes some trades that would have come back and paid. You cannot have the first benefit without paying the second cost, because at the moment you close you do not know which kind of trade you are holding. The entire question is which of the two is bigger for your particular method.</p>
+
+<p>Most writing on this picks a side and argues it. A business does not pick a side, it prices both and compares. That is what the rest of this article does, and the comparison turns out to rest on a single quantity you can measure.</p>
+
+<h2>The two exits that are not the same decision</h2>
+
+<p>Before the arithmetic, one distinction that gets skipped and causes real damage. Closing a loser early and moving a stop to break even are opposite decisions, even though both involve touching the stop while a trade is live. One takes a definite small loss to avoid a larger one. The other gives up protection against a reversal in order to remove risk from a trade that is already ahead. They have different arithmetic, different failure modes and different emotional triggers.</p>
+
+<p>This article is about the first one only. If the trade is already in profit and you are wondering whether to lock it in, that is a different question with a different answer, and the companion piece on <a href="/how-to-take-profit-like-a-business.html">how to take profit like a business</a> covers it. Keep the two apart in your own rules, because a plan that blurs them will cut winners and hold losers, which is exactly backwards.</p>
+
+<h2>The number that decides when to close a losing trade</h2>
+
+<p>Here is the comparison, with assumptions stated plainly so you can check every figure and swap in your own. Assume a book that risks exactly one unit per position, written 1R, and targets 2R. Assume four trades in ten reach the target. Those numbers are illustrative, they are not a measurement of any account and they are not a forecast. On those assumptions, letting the stop do its work gives an expectancy, meaning the average result per trade over many trades, of four winners paying 2R each minus six losers costing 1R each, divided by ten trades, which is plus 0.2R.</p>
+
+<p>Now add the early exit rule: close every losing position once it is 0.5R against you, instead of waiting for the full 1R stop. If that rule only ever caught trades that were going to lose anyway, it would be free money, halving every loss and changing nothing else. Expectancy would jump to plus 0.5R per trade.</p>
+
+<p>It is not free, because some of the trades that eventually reach 2R dip to minus 0.5R first. Those get cut too, and each one turns a plus 2R winner into a minus 0.5R loser, a swing of 2.5R. Call the share of your eventual winners that first dip that far the <strong>dip rate</strong>, written <em>f</em>. Everything depends on it.</p>
+
+<figure><img src="/assets/hero/when-to-close-a-losing-trade-chart.png" alt="When to close a losing trade, chart comparing expectancy per trade for cutting losers at half the stop against letting the stop do its work, across four values for the share of winners that first dip to minus half a risk unit" style="width:100%;height:auto;border-radius:6px" loading="lazy"><figcaption>When to close a losing trade depends on one measurable quantity: how often your eventual winners dip to half your stop distance before they work.</figcaption></figure>
+
+<table class="jtable"><thead><tr><th>Dip rate</th><th>Cut losers at half the stop</th><th>Let the stop do its work</th></tr></thead><tbody><tr><td>0 per cent</td><td><strong>+0.50R</strong> per trade</td><td>+0.20R per trade</td></tr><tr><td>15 per cent</td><td><strong>+0.35R</strong> per trade</td><td>+0.20R per trade</td></tr><tr><td>30 per cent</td><td>+0.20R per trade</td><td>+0.20R per trade</td></tr><tr><td>45 per cent</td><td>+0.05R per trade</td><td><strong>+0.20R</strong> per trade</td></tr></tbody></table>
+
+<p>Read it down the table. At a dip rate of zero the early cut earns plus 0.5R a trade against plus 0.2R for holding. At 15 per cent it earns plus 0.35R, still well ahead. At 30 per cent the two rules are exactly equal. Past that the cut loses ground: at 45 per cent it earns plus 0.05R, a quarter of what simply holding the stop would have made.</p>
+
+<p><strong>So the break-even is 30 per cent.</strong> On these assumptions, cutting losers at half your stop is the better rule if fewer than three in ten of your eventual winners first dip that far against you, and the worse rule if more than three in ten do. That single percentage, measured from your own journal, settles an argument people run on instinct for years.</p>
+
+<p>The number is not universal and I want to be exact about that. Change the target to 3R and the break-even moves, because the winner you forfeit is bigger. Change the cut from 0.5R to 0.7R and it moves again. The method is what transfers, not the 30 per cent. Run it on your own payoff and your own cut level and you will get your own figure.</p>
+
+<h2>How to measure your own <em>f</em>, in about an hour</h2>
+
+<p>This is the part that makes the whole thing usable, and it needs no new software. Open your journal, take your last fifty closed trades, and look only at the ones that reached your target. For each of those winners, ask one question: before it worked, did it ever trade half your stop distance against you? Count the yeses, divide by the number of winners, and that is your <em>f</em>.</p>
+
+<p>If your journal does not record the worst point a trade reached, it is not recording the thing that decides this, and that is worth fixing before the next trade. The column has a name, maximum adverse excursion, and it is one number written down at close. The broader case for the record keeping is in <a href="/trading-journal-template.html">the trading journal template</a>, but you only need that one extra column for this.</p>
+
+<p>Two honest cautions about the measurement. Fifty trades is a small sample, so treat the first answer as a direction rather than a verdict, and recompute it as the journal grows. And your <em>f</em> will differ by market condition, because winners dip further in choppy conditions than in trending ones. If you have enough trades, split the count.</p>
+
+<h2>The recovery arithmetic nobody runs until it is late</h2>
+
+<p>There is a second reason this decision matters more than it looks, and it is not about any single trade. Losses are not symmetrical with gains, and the gap widens fast.</p>
+
+<table class="jtable"><thead><tr><th>Account down by</th><th>Gain needed on what is left</th></tr></thead><tbody><tr><td>10 per cent</td><td>11.1 per cent</td></tr><tr><td>20 per cent</td><td>25.0 per cent</td></tr><tr><td>30 per cent</td><td>42.9 per cent</td></tr><tr><td>40 per cent</td><td>66.7 per cent</td></tr><tr><td>50 per cent</td><td><strong>100.0 per cent</strong>, a doubling</td></tr></tbody></table>
+
+<p>The arithmetic is simply the loss divided by what remains, and it assumes no deposits and no withdrawals. A 50 per cent loss needs a doubling just to return to where you started.</p>
+
+<p>Read those four figures as a single sentence: the deeper the hole, the less the same skill can do about it. A method that produced a steady result before a 40 per cent drawdown has to produce 66.7 per cent to undo it, and nothing about the method changed. This is why the question of when to close a losing trade is not really about one trade. It is about keeping the account in the part of the curve where recovery is still an ordinary outcome rather than an extraordinary one. The daily version of the same control is in <a href="/how-to-set-a-daily-loss-limit.html">how to set a daily loss limit</a>.</p>
+
+<p>It also reframes what a stop is for. A stop is not a prediction and it is not a target. It is the clause in your own operating agreement that caps what one bad decision is allowed to cost the business.</p>
+
+<h2>Why holding feels right, and what the research found</h2>
+
+<p>If the arithmetic is this plain, why is holding losers the most common failure in retail trading? Because the pull is documented, measured and named, and knowing that helps more than willpower does.</p>
+
+<p>Terrance Odean examined trading records for 10,000 accounts at a large discount brokerage house and tested what he called the disposition effect, which his abstract defines as the tendency of investors to hold losing investments too long and sell winning investments too soon. He found a strong preference for realising winners rather than losers. He also checked the obvious innocent explanations and ruled them out: the behaviour was not explained by portfolio rebalancing, nor by avoiding the higher trading costs of low priced stocks, and it was not justified by what the holdings did afterwards. The paper is Are Investors Reluctant to Realize Their Losses?, The Journal of Finance volume 53, pages 1775 to 1798, 1998, DOI 10.1111/0022-1082.00072, verified through the Crossref API rather than from memory.</p>
+
+<p>Regulators have observed the same thing from the other end. The Financial Conduct Authority, reviewing contract for difference firms in its December 2016 consultation paper CP16/40, wrote in a footnote that there is "a behavioural tendency for clients to run losses (although they may be closed out in some cases) while taking smaller profits". That is a supervisor describing the disposition effect in the exact population this article is written for, from account data rather than from theory.</p>
+
+<p>The same FCA paper reports what that tendency adds up to. Looking at a sample of retail client accounts, it found that "more than 80% of client accounts made a loss over a year, with less than 20% of client accounts in profit". Two years later the European Securities and Markets Authority put the range across EU jurisdictions at 74 to 89 per cent of retail accounts typically losing money, and in its announcement of 27 March 2018 capped retail leverage on gold at 20:1 for that reason. Those ESMA measures were temporary, and national regulators set their own limits afterwards: the FCA's final rules of July 2019 limit leverage to between 30:1 and 2:1 depending on the volatility of the underlying asset. Check what applies where you trade rather than assuming either figure is live for you.</p>
+
+<p>None of those figures tells you when to close any particular trade. What they tell you is that the instinct you are fighting is not a personal weakness, it is the default setting of the entire retail population, measured repeatedly by people with access to the accounts. You will not out-feel it. You replace it with a rule, computed once and written down.</p>
+
+<h2>What readers actually say about this</h2>
+
+<p>Roughly 326 messages in my inbox touch on recovering from a loss, which is a keyword count across my own Telegram messages rather than a survey of anyone. The wording repeats so closely that it reads like one person writing in many times.</p>
+
+<p>One reader wrote:</p>
+
+<blockquote>Bro if hold a bit mor and 0.1 lot size i think almost recover.</blockquote>
+
+<p>Another put the live decision exactly as it feels in the moment:</p>
+
+<blockquote>same this situation, what should be my next step, buy or sell more than 0.1 to recover fast or should I stay in the same level?</blockquote>
+
+<p>A third described the opposite failure, cutting from fear rather than from a rule:</p>
+
+<blockquote>but I get scared when it doesnt move my way and close it fast.</blockquote>
+
+<p>And one that names the pattern better than any textbook:</p>
+
+<blockquote>I have to be honest with you, I've been repeating this same mistake since July 2025. Every time I lose, I try to recover too fast and blow my account. This time I'm forcing myself to strictly use 0.01 lot and proper Stop Loss, no matter what.</blockquote>
+
+<p>Read those four together and notice what is missing from all of them. Not one mentions a number. Every one is a decision being made live, under pressure, with the position open and the money moving. That is the condition this article is trying to get you out of, and the way out is to have decided in advance.</p>
+
+<h2>What to do with this, concretely</h2>
+
+<ol>
+<li><strong>Add one column to your journal.</strong> The worst point each trade reached against you, written down at close. Without it you cannot compute anything here.</li>
+<li><strong>Compute your own <em>f</em>.</strong> Of your last fifty winners, what share first went half your stop distance against you? That is the number the decision turns on.</li>
+<li><strong>Compare it against your own break-even, not mine.</strong> Run the same two-line calculation with your payoff and your cut level. If your <em>f</em> is comfortably below the break-even, an early-cut rule is worth writing down. If it is above, your stop is already the better rule and the honest move is to leave it alone.</li>
+<li><strong>Write the answer into the plan, once.</strong> Whichever way it comes out, it becomes a rule set before the trade rather than a judgement made during it. That is the entire difference.</li>
+</ol>
+
+<p>The place that rule belongs is the <a href="/one-page-trading-business-plan-template.html">one page trading business plan</a>, next to the risk ceiling it protects. And if the loss has already happened and the question is what to do with it in the books rather than on the chart, <a href="/is-a-losing-trade-a-business-expense.html">is a losing trade a business expense</a> takes it from there.</p>
+
+<div style="background:#faf3e2;border:1px solid rgba(199,147,49,.35);border-left:4px solid #c79331;border-radius:8px;padding:22px 24px;margin:34px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"><div style="font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9a6f1e;margin-bottom:8px">Free gold survival sheet</div><p style="margin:0 0 14px;color:#2a2418;font-size:1rem;line-height:1.55">Get the free one page trading business plan, the single sheet that sets your risk ceiling, your costs and your controls before the next trade rather than after it. One email, no spam, unsubscribe anytime.</p><a href="/business-plan/" style="display:inline-block;background:#c79331;color:#1c1710;text-decoration:none;font-weight:700;font-size:.9rem;padding:11px 22px;border-radius:4px">Get the free business plan &rarr;</a></div>
+
+<h2>Frequently asked questions</h2>
+
+<h3>Should I close a losing trade before it hits my stop?</h3>
+
+<p>Only if you have measured that it pays, and the measurement is specific. On the worked example here, risking 1R for a 2R target with four winners in ten, cutting losers at half the stop beats holding only when fewer than 30 per cent of your eventual winners first dip that far against you. Above that threshold the forfeited winners cost more than the halved losers save. The answer therefore depends on your own method rather than on a principle, and you can compute it from fifty trades in your journal. What is never right is moving the stop further away, which is the only one of the three options with no arithmetic behind it at all.</p>
+
+<h3>How do I know if a losing trade will come back?</h3>
+
+<p>You do not, and no technique changes that. This is the point people most want to argue with, so it is worth being blunt: at the moment you are deciding, a trade that recovers and a trade that keeps falling look identical. What you can know is the statistical shape of your own trades, specifically how often the ones that eventually work spend time underwater first. That is a property of your method measured across many trades, not a reading of the one in front of you. Trading the shape is a business decision. Trading the feeling is the behaviour the FCA and ESMA data describe.</p>
+
+<h3>Is it better to cut losses quickly or let the stop do its work?</h3>
+
+<p>Neither, as a universal rule, which is why the slogans on both sides are unhelpful. Cutting quickly is better when your winners rarely go far against you before working, typically in trending conditions or with entries that are already confirmed. Letting the stop work is better when your winners routinely dip first, which is common with entries placed in anticipation. One break-even number separates the two cases and you can measure it. Picking a camp without measuring is how traders end up applying the right rule to the wrong method for years.</p>
+
+<h3>What is the disposition effect?</h3>
+
+<p>It is the documented tendency of investors to hold losing positions too long and sell winning ones too soon. Terrance Odean tested it on 10,000 accounts at a large discount brokerage and found a strong preference for realising winners over losers, with the usual innocent explanations ruled out. The FCA observed the same behaviour in retail contract for difference accounts, describing a tendency for clients to run losses while taking smaller profits. It matters here because it is the force pulling against every conclusion in this article, and because it is a population-level default rather than a personal flaw.</p>
+
+<h3>Why does a 50 per cent loss need a 100 per cent gain to recover?</h3>
+
+<p>Because the gain is measured on what is left, not on what you started with. Halve an account and the remaining half has to double to get back, which is the same money but twice the percentage. The pattern runs all the way down: 10 per cent needs 11.1 per cent, 20 per cent needs 25 per cent, 30 per cent needs 42.9 per cent. This assumes no deposits and no withdrawals. It is the clearest argument for controlling the size of losses while they are still small, because the arithmetic gets harder faster than most people expect.</p>
+
+<h2>Where REX Trading Signal fits</h2>
+
+<p>REX Trading Signal is free to read and stays free. The work here is to treat an account like a business, which means the exit rules, the records and the risk ceiling get written down before the trade rather than argued about during it. There is a free one page business plan linked above and a Telegram channel where this material gets discussed as it comes up. There is nothing to buy to follow along, and no promise attached to any of it.</p>
+
+<p>Assumptions and sources, stated so you can check every figure. The published figures are these. From Odean, Are Investors Reluctant to Realize Their Losses?, The Journal of Finance volume 53, pages 1775 to 1798, 1998, DOI 10.1111/0022-1082.00072 verified through the Crossref API: trading records for 10,000 accounts at a large discount brokerage house, a strong preference for realising winners rather than losers, and the explicit finding that the behaviour was not explained by rebalancing, by the trading costs of low priced stocks, or by subsequent performance. From the Financial Conduct Authority consultation paper CP16/40 of December 2016: that more than 80 per cent of client accounts made a loss over a year with less than 20 per cent in profit, and the footnote describing a behavioural tendency for clients to run losses while taking smaller profits. From the ESMA announcement of 27 March 2018: that 74 to 89 per cent of retail accounts typically lose money on contracts for difference, and that it capped retail leverage on gold at 20:1. Those measures were temporary. From the FCA policy statement PS19/18, first published 1 July 2019: that its final rules limit leverage to between 30:1 and 2:1 depending on the volatility of the underlying asset.</p>
+
+<p>Everything else is my own arithmetic from assumptions I chose, and the division matters. The assumptions are: 1R risked per position, a 2R target, a 40 per cent strike rate, an early cut taken at 0.5R, trades independent of one another, and dealing costs excluded. None of those is a measurement of a real account, none is a forecast, and the strike rate in particular is an input to a worked example rather than a claim that any method achieves it. From them, holding the stop gives plus 0.2R per trade, and cutting at 0.5R gives plus 0.5R, plus 0.35R, plus 0.2R and plus 0.05R as the share of eventual winners that first dip to 0.5R rises through 0, 15, 30 and 45 per cent, so the two rules break even at 30 per cent. The recovery figures of 11.1, 25, 42.9, 66.7 and 100 per cent are the loss divided by the remaining balance, for losses of 10, 20, 30, 40 and 50 per cent, assuming no deposits or withdrawals.</p>
+
+<p>What the model leaves out, and it leaves out plenty. Real trades are not independent, because market conditions cluster. Real strike rates and payoffs drift rather than holding still. Dealing costs, financing and slippage are excluded and all of them reduce the result. A fixed 2R payoff stands in for a distribution of outcomes, and a fixed 0.5R cut stands in for a decision that in practice gets made at varying distances. The direction of the conclusion survives these, because the trade off between cheaper losers and forfeited winners exists under any of them, but the 30 per cent belongs to the assumptions and not to the world. The reader quotes are from my own Telegram inbox, anonymised, with wording left as written apart from removing anything identifying, and the figure of roughly 326 messages is a keyword count across that inbox rather than a survey of anybody.</p>
+
+<h2>About the author</h2>
+
+<p>Rex writes REX Trading Signal, where the standing position is that an account is a business and deserves the same boring infrastructure any other business gets. To be straight about where this one comes from: the 30 per cent break-even is my own arithmetic from assumptions I wrote down two sections above it, and the published figures are read off a regulator's consultation paper and a peer reviewed abstract whose DOI I verified rather than remembered. He has no view on whether you should cut your losers early, which is the honest position given that the answer depends on a number only your own journal holds. To be straight about the commercial side: REX runs a paid signal room, linked at the top of this page, alongside everything here that is free, and you should read anything written by someone who sells something with that in view. His one firm opinion is that moving a stop further away is not a third option, it is the moment the business stopped having a plan. You can read more <a href="/about.html">about REX Trading Signal here</a>.</p>
+
+<p>External references: <a href="https://www.fca.org.uk/publication/consultation/cp16-40.pdf" target="_blank" rel="noopener nofollow">the FCA consultation paper CP16/40, December 2016</a> for the finding that more than 80 per cent of client accounts made a loss over a year and for the observed tendency to run losses while taking smaller profits, <a href="https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors" target="_blank" rel="noopener nofollow">the ESMA announcement on CFD restrictions</a> for the 74 to 89 per cent range and the 2018 retail leverage cap of 20:1 on gold, <a href="https://www.fca.org.uk/publications/policy-statements/ps19-18-restricting-contract-difference-products-sold-retail-clients" target="_blank" rel="noopener nofollow">the FCA policy statement PS19/18 of July 2019</a> for the 30:1 to 2:1 band that replaced it in the United Kingdom, and <a href="https://doi.org/10.1111/0022-1082.00072" target="_blank" rel="noopener nofollow">Odean, Are Investors Reluctant to Realize Their Losses?, The Journal of Finance, 1998</a> for the disposition effect and the 10,000 account sample.</p>
+
+<hr />
+
+<p><em>This article is educational and general in nature. It is not financial advice, and it does not account for your circumstances or your jurisdiction. The percentages in it are arithmetic from clearly stated illustrative assumptions, not measurements of any real account and not projections of what any method will produce. The strike rate, payoff and cut level used are inputs to a worked example and are not a claim that they are achievable. Nothing here tells you to close or to hold any particular position, and the central argument is that the answer depends on a number you must measure for yourself. Nothing here is a recommendation to buy, sell or avoid any instrument, venue or service, and no entry, stop or target discussed should be treated as a signal. Trading leveraged products carries a substantial risk of loss and most retail accounts lose money.</em></p>
+</div></div>
+</article>
+
+<section class="cta">
+ <div class="wrap">
+ <h2>Decide the exit before the trade, not during it.</h2>
+<p>Follow along on Telegram for the daily record, losing days and cancelled setups included, so you can judge the process instead of a highlight reel.</p>
+ <a class="tg-btn" href="https://t.me/+9ucAvYILgscxNzk1">Follow REX Trading Signal &rarr;</a>
+ <span class="sub">Free to follow. No pressure, no countdown, stay as long as it earns your trust.</span>
+ </div>
+</section>
+
+<section class="more">
+ <div class="wrap">
+ <p class="label">More from the journal</p>
+  <div class="grid3">
+<a class="card" href="/how-to-take-profit-like-a-business.html">
+<span class="tag">Operations</span>
+<h3>How to Take Profit Like a Business</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+<a class="card" href="/is-a-losing-trade-a-business-expense.html">
+<span class="tag">Operations</span>
+<h3>Is a Losing Trade a Business Expense?</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+<a class="card" href="/one-page-trading-business-plan-template.html">
+<span class="tag">Planning</span>
+<h3>The One Page Trading Business Plan</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+</div>
+</section>
+
+<footer>
+ <div class="wrap">
+ <section class="rex-about" aria-label="About REX Trading Signal"><div class="rex-about-inner"><div class="rex-about-head"><a class="rex-about-brand" href="/" translate="no"><img class="rex-about-logo" src="/assets/rex-mark.png" width="104" height="58" alt="REX TRADING SIGNAL" loading="lazy"></a><div class="rex-about-social"><a class="rex-about-social-link" href="https://t.me/+9ucAvYILgscxNzk1" aria-label="REX Trading Signal on Telegram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.04 15.47 8.7 20.2c.48 0 .69-.21.94-.46l2.25-2.15 4.67 3.42c.86.47 1.47.22 1.7-.79l3.08-14.44c.3-1.26-.46-1.76-1.29-1.45L1.9 9.86c-1.23.48-1.21 1.17-.21 1.48l4.6 1.43 10.68-6.73c.5-.33.96-.15.58.18z"/></svg></a><a class="rex-about-social-link" href="https://www.youtube.com/channel/UC1lia30Cj5vfDS3Nv1b-oqA" aria-label="REX Trading Signal on YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.9a3 3 0 0 0-2.12-2.13C19.5 4.25 12 4.25 12 4.25s-7.5 0-9.38.52A3 3 0 0 0 .5 6.9C0 8.79 0 12 0 12s0 3.21.5 5.1a3 3 0 0 0 2.12 2.13c1.88.52 9.38.52 9.38.52s7.5 0 9.38-.52a3 3 0 0 0 2.12-2.13C24 15.21 24 12 24 12s0-3.21-.5-5.1ZM9.6 15.57V8.43L15.82 12 9.6 15.57Z"/></svg></a><a class="rex-about-social-link" href="https://www.instagram.com/rextradingsignalss" aria-label="REX Trading Signal on Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14c-.3.76-.5 1.63-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91a5.88 5.88 0 0 0 1.38 2.13 5.88 5.88 0 0 0 2.13 1.38c.76.3 1.63.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a6.13 6.13 0 0 0 3.51-3.51c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84ZM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4Zm7.85-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44Z"/></svg></a><a class="rex-about-social-link" href="https://www.facebook.com/rextradingsignal" aria-label="REX Trading Signal on Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.12 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a></div></div><p class="rex-about-lead">REX Trading Signal helps new traders run the market like a business instead of a guessing game, in plain words that will not put you to sleep.</p><p class="rex-about-copy">We cover gold, forex and crypto through the numbers any owner would track, costs, risk, written records and a weekly review, in plain language with examples you can copy straight into your own journal. We are also a community of traders who support each other day after day in the market.</p></div></section><p><strong>Risk disclosure.</strong> Trading gold (XAUUSD) and other leveraged products involves substantial risk of loss and is not suitable for every investor. Past performance, including any results shared on this site or on Telegram, does not guarantee future results. Nothing here is financial advice; it is personal experience shared for education. Never trade money you cannot afford to lose.</p>
+ <p class="fine">© 2026 REX Trading Signal · Telegram: @REXTradingSignal · Personal views, for reference only.</p>
+ </div>
+</footer>
+
+<script defer src="/assets/track.js"></script>
+
+<script defer src="/assets/portal.js"></script>
+</body>
+</html>
