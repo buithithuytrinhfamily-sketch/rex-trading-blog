@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script src="/assets/consent.js" data-color="#d62828" data-privacy="/privacy/"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WL6P2VP6P9"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WL6P2VP6P9');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When to Move Stop Loss to Break Even, and the Number That Decides It, REX Trading Signal</title>
+<meta name="description" content="When to move stop loss to break even: the policy pays only if fewer than 1/(1+R) of your retraced trades would have recovered. For a 2R target that is 33.3 per cent. The arithmetic, shown.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When to Move Stop Loss to Break Even">
+<meta property="og:description" content="When to move stop loss to break even: the policy pays only if fewer than 1/(1+R) of your retraced trades would have recovered. For a 2R target that is 33.3 per cent. The arithmetic, shown.">
+<meta property="og:url" content="https://rextradingsignal.com/when-to-move-stop-loss-to-break-even.html">
+<meta property="og:image" content="https://rextradingsignal.com/assets/hero/when-to-move-stop-loss-to-break-even.png">
+<meta property="og:image:alt" content="When to Move Stop Loss to Break Even">
+<meta name="twitter:image:alt" content="When to Move Stop Loss to Break Even">
+<link rel="canonical" href="https://rextradingsignal.com/when-to-move-stop-loss-to-break-even.html">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+ :root{
+ --paper:#fdf6f2;
+ --sand:#f8e9e4;
+ --sand-2:#f0d6cd;
+ --ink:#23120f;
+ --muted:#85655e;
+ --gold:#d6262c;
+ --gold-deep:#a31b20;
+ --loss:#a3181d;
+ --win:#3f8557;
+ --hairline:rgba(163,27,32,.20);
+ --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ --mono:"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+ }
+ html{scroll-behavior:smooth}
+ body{background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.7;margin:0}
+ a{color:var(--gold-deep);text-decoration:none}
+ a:hover{text-decoration:underline}
+ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+ .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+ .topbar{position:sticky;top:0;z-index:20;background:rgba(35,18,15,.97);backdrop-filter:blur(8px)}
+ .topbar .wrap{display:flex;align-items:center;gap:28px;height:64px}
+ .wordmark{font-family:var(--sans);font-weight:800;font-size:1.05rem;letter-spacing:.22em;color:#faf1ee}
+ .wordmark b{color:var(--gold)}
+ .wordmark:hover{text-decoration:none}
+ nav.menu{display:flex;gap:22px;margin-left:auto;font-family:var(--sans);font-size:.82rem;letter-spacing:.08em}
+ nav.menu a{color:#c9a29b;text-transform:uppercase}
+ nav.menu a[aria-current]{color:#faf1ee}
+ .tg-btn{font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--gold);padding:9px 16px;border-radius:3px;white-space:nowrap}
+ .tg-btn:hover{text-decoration:none;background:var(--gold-deep)}
+ .ticker{border-bottom:1px solid var(--hairline);background:var(--sand);font-family:var(--mono);font-size:.72rem;color:var(--muted);overflow-x:auto;white-space:nowrap}
+ .ticker .wrap{display:flex;gap:34px;padding:8px 24px}
+ .ticker span b{color:var(--ink);font-weight:500}
+ .up{color:var(--win);font-style:normal} .dn{color:var(--loss);font-style:normal}
+ .hero{padding:76px 0 64px;border-bottom:1px solid var(--hairline);
+ background:
+ radial-gradient(900px 480px at 85% 0%, rgba(214,38,44,.12), transparent 62%),
+ radial-gradient(700px 380px at -5% 100%, rgba(214,38,44,.06), transparent 60%),
+ var(--paper);}
+ .hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center}
+ .eyebrow{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 22px}
+ .hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;font-weight:600;margin:0;max-width:19ch;text-wrap:balance}
+ .hero h1 .q{color:var(--gold-deep)}
+ .hero p.standfirst{font-size:1.12rem;color:var(--muted);max-width:52ch;margin:26px 0 0}
+ .byline{display:flex;align-items:center;gap:12px;margin-top:32px;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+ .byline b{color:var(--ink);font-weight:600}
+ .portrait{justify-self:end;text-align:center}
+ .portrait img{width:260px;height:260px;object-fit:cover;border-radius:50%;border:4px solid #fff;
+ box-shadow:0 0 0 1px var(--hairline),0 18px 44px rgba(163,27,32,.22);display:block;margin:0 auto}
+ .portrait .cap{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:14px}
+ .portrait .cap b{color:var(--ink)}
+ @media (max-width:820px){
+ .hero .wrap{grid-template-columns:1fr;gap:40px}
+ .portrait{justify-self:start;text-align:left}
+ .portrait img{margin:0}
+ }
+ .fade{opacity:0;transform:translateY(14px);animation:rise .7s ease forwards}
+ .fade.d1{animation-delay:.12s}.fade.d2{animation-delay:.24s}.fade.d3{animation-delay:.36s}
+ @keyframes rise{to{opacity:1;transform:none}}
+ @media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+ .rules{border-bottom:1px solid var(--hairline);background:var(--sand)}
+ .rules .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hairline);padding:0}
+ .rule{background:var(--sand);padding:28px 26px}
+ .rule .no{font-family:var(--mono);font-size:.72rem;color:var(--gold-deep);letter-spacing:.14em}
+ .rule h3{font-family:var(--sans);font-size:1rem;font-weight:700;margin:10px 0 8px;letter-spacing:.01em}
+ .rule p{font-size:.92rem;color:var(--muted);margin:0;line-height:1.6}
+ @media (max-width:760px){.rules .wrap{grid-template-columns:1fr}}
+ .article{padding:72px 0 40px}
+ .article .body{max-width:65ch;margin:0 auto}
+ .article h2{font-size:1.5rem;font-weight:600;margin:60px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--hairline);text-wrap:balance}
+ .article h2:first-child{margin-top:0}
+ .article p{margin:0 0 1.15em}
+ .article p.big{font-size:1.16rem}
+ .article strong{color:var(--ink);font-weight:700}
+ .key{color:var(--gold-deep);font-style:normal;font-weight:700}
+ .pull{border-left:3px solid var(--gold);padding:6px 0 6px 24px;margin:34px 0;font-size:1.28rem;line-height:1.5;color:var(--ink);font-weight:500;text-wrap:balance}
+ .article h3{font-family:var(--sans);font-size:1.08rem;font-weight:700;margin:36px 0 10px;letter-spacing:.01em;color:var(--ink)}
+ .article h3 + p{margin-top:0}
+ .article ol,.article ul{margin:0 0 1.15em;padding-left:1.4em}
+ .article li{margin:0 0 .55em;padding-left:.2em}
+ .article li::marker{color:var(--gold-deep)}
+ .article blockquote{border-left:3px solid var(--gold);margin:30px 0;padding:4px 0 4px 22px;font-style:italic;color:var(--ink)}
+ .article figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--sand-2)}
+ .cta{border-top:1px solid var(--hairline);background:
+ radial-gradient(700px 320px at 50% 130%, rgba(214,38,44,.28), transparent 65%), var(--ink);color:#faf1ee}
+ .cta .wrap{padding:72px 24px;text-align:center}
+ .cta h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:600;margin:0 auto 14px;max-width:24ch;text-wrap:balance}
+ .cta p{color:#d4aca6;max-width:46ch;margin:0 auto 30px}
+ .cta .tg-btn{font-size:.9rem;padding:14px 26px}
+ .cta .sub{display:block;font-family:var(--sans);font-size:.76rem;color:#ab837d;margin-top:16px}
+ .more{padding:70px 0;background:var(--paper)}
+ .more .label{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 26px}
+ .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+ .card{background:#fff;border:1px solid var(--sand-2);border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,box-shadow .2s;color:var(--ink)}
+ .card:hover{border-color:var(--gold);box-shadow:0 8px 24px rgba(163,27,32,.10);text-decoration:none}
+ .card .tag{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+ .card .tag.loss{color:var(--loss)} .card .tag.win{color:var(--win)}
+ .card h3{font-size:1.12rem;font-weight:600;margin:0;line-height:1.35;text-wrap:balance}
+ .card p{font-size:.9rem;color:var(--muted);margin:0;line-height:1.6;font-family:var(--sans)}
+ .card .read{margin-top:auto;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep)}
+ @media (max-width:760px){.grid3{grid-template-columns:1fr}}
+ footer{background:var(--ink);color:#d4aca6}
+ footer .wrap{padding:44px 24px;display:grid;gap:18px}
+ footer .brand{font-family:var(--sans);font-weight:800;letter-spacing:.22em;font-size:.9rem;color:#faf1ee}
+ footer .brand b{color:var(--gold)}
+ footer p{font-family:var(--sans);font-size:.76rem;line-height:1.7;max-width:88ch;margin:0}
+ footer p strong{color:#faf1ee}
+ footer .fine{color:#97726b}
+
+ /* Bảng nhỏ xin email trước khi sang Telegram, 07/08/2026 theo yêu cầu chị Trinh. */
+ .tgate{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,10,9,.72)}
+ .tgate[open]{display:flex}
+ .tgate__card{position:relative;width:100%;max-width:430px;background:var(--paper);color:var(--ink);border:1px solid var(--sand-2);border-radius:8px;padding:30px 28px 26px;box-shadow:0 24px 60px rgba(0,0,0,.45);text-align:left}
+ .tgate__x{position:absolute;top:9px;right:11px;width:32px;height:32px;font:400 24px/1 var(--sans);color:var(--muted);background:none;border:0;cursor:pointer;border-radius:4px}
+ .tgate__x:hover{background:var(--sand)}
+ .tgate__k{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 8px}
+ .tgate__h{font-family:var(--serif);font-size:1.28rem;line-height:1.3;font-weight:600;margin:0 0 8px}
+ .tgate__s{font-family:var(--sans);font-size:.86rem;line-height:1.5;color:var(--muted);margin:0 0 18px}
+ .tgate input[type=email]{width:100%;box-sizing:border-box;padding:13px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--sand-2);border-radius:4px;margin:0 0 10px}
+ .tgate input[type=email]:focus{outline:3px solid var(--gold);outline-offset:1px}
+ .tgate button[type=submit]{width:100%;padding:14px 18px;font-family:var(--sans);font-size:.95rem;font-weight:700;color:#fff;background:var(--gold);border:0;border-radius:4px;cursor:pointer}
+ .tgate button[type=submit]:hover{background:var(--gold-deep)}
+ .tgate button[type=submit][disabled]{opacity:.6;cursor:default}
+ .tgate__hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+ .tgate__msg{font-family:var(--sans);font-size:.82rem;margin:10px 0 0;min-height:1em;color:var(--gold-deep)}
+ .tgate__msg.bad{color:var(--loss)}
+ .tgate__note{font-family:var(--sans);font-size:.72rem;line-height:1.55;color:var(--muted);margin:14px 0 0}
+ .tgate__skip{display:block;width:100%;margin:12px 0 0;padding:4px;font-family:var(--sans);font-size:.78rem;color:var(--muted);background:none;border:0;text-decoration:underline;cursor:pointer}
+ .article .body code{overflow-wrap:anywhere;word-break:break-word}
+.jtable{width:100%;border-collapse:collapse;margin:30px 0;font-family:var(--sans);font-size:.9rem;background:#fff;border:1px solid var(--hairline);border-radius:4px;overflow:hidden}
+.jtable th{background:var(--ink);color:#faf1ee;text-align:left;font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:12px 14px}
+.jtable td{padding:12px 14px;border-top:1px solid var(--sand-2);vertical-align:top;color:var(--ink);line-height:1.5}
+.jtable tr:nth-child(even) td{background:#fffafa}
+.jtable td:first-child{font-weight:600;white-space:nowrap}
+.jtable strong{color:var(--gold-deep)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When to Move Stop Loss to Break Even, and the Number That Decides It", "description": "When to move stop loss to break even: the policy pays only if fewer than 1/(1+R) of your retraced trades would have recovered. For a 2R target that is 33.3 per cent. The arithmetic, shown.", "image": "https://rextradingsignal.com/assets/hero/when-to-move-stop-loss-to-break-even.png", "author": {"@type": "Person", "name": "Rex", "url": "https://rextradingsignal.com/about.html", "sameAs": ["https://www.youtube.com/channel/UC1lia30Cj5vfDS3Nv1b-oqA", "https://www.instagram.com/rextradingsignalss", "https://www.facebook.com/rextradingsignal", "https://t.me/s/REXTradingSignal"]}, "publisher": {"@type": "Organization", "name": "REX Trading Signal", "logo": {"@type": "ImageObject", "url": "https://rextradingsignal.com/avatar.jpg"}}, "datePublished": "2026-12-27", "dateModified": "2026-12-27", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://rextradingsignal.com/when-to-move-stop-loss-to-break-even.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rextradingsignal.com/"}, {"@type": "ListItem", "position": 2, "name": "When to Move Stop Loss to Break Even", "item": "https://rextradingsignal.com/when-to-move-stop-loss-to-break-even.html"}]}</script>
+<link rel="stylesheet" href="/assets/reading.css">
+<link rel="stylesheet" href="/assets/portal.css">
+<link rel="stylesheet" href="/assets/about.css"></head>
+<body>
+
+<header class="portal-header"><div class="portal-shell portal-masthead"><a class="portal-logo" href="/" aria-label="REX Trading Signal home">RE<span>X</span><small>TRADING SIGNAL</small></a><p class="portal-tagline">Learn the process. Protect your capital.</p><div class="portal-actions"><a href="/my-learning/">My learning</a><a class="rex-button" href="https://t.me/+9ucAvYILgscxNzk1">Join free on Telegram</a></div></div><div class="portal-shell portal-nav-control"><button class="portal-menu-toggle" aria-controls="rex-primary-nav" aria-expanded="false" hidden>Browse sections <span aria-hidden="true">☰</span></button></div><nav id="rex-primary-nav" class="portal-shell portal-nav" aria-label="Main navigation"><a href="/">Home</a><details><summary>Markets</summary><div class="portal-submenu"><a href="/markets/">Market overview</a><a href="/markets/forex/">Forex snapshot</a><a href="/markets/currency-strength/">Currency strength</a><a href="/markets/volatility/">Currency volatility</a><a href="/markets/movers/">Top movers</a><a href="/markets/heatmap/">Forex heatmap</a><a href="/markets/crypto/">Crypto snapshot</a><a href="/markets/crypto-strength/">Crypto strength</a><a href="/markets/crypto-volatility/">Crypto volatility</a><a href="/markets/crypto-heatmap/">Crypto heatmap</a></div></details><details><summary>Trading</summary><div class="portal-submenu"><a href="/trading/">All trading articles</a><a href="/trading/trade-ideas/">Trade ideas</a><a href="/trading/technical-analysis/">Technical analysis</a><a href="/trading/psychology/">Psychology</a><a href="/trading/systems/">Trading systems</a><a href="/crypto/guides/">Crypto guides</a></div></details><details><summary>Learn Forex</summary><div class="portal-submenu"><a href="/learn/forex/">Forex &amp; gold academy</a><a href="/glossary/">Forex glossary</a><a href="/quizzes/">Forex quizzes</a><a href="/my-learning/">My learning</a></div></details><details><summary>Learn Crypto</summary><div class="portal-submenu"><a href="/learn/crypto/">Crypto academy</a><a href="/crypto/glossary/">Crypto glossary</a><a href="/crypto/quizzes/">Crypto quizzes</a><a href="/crypto/guides/">Crypto guides</a></div></details><details><summary>Tools</summary><div class="portal-submenu"><a href="/tools/">All tools</a><a href="/tools/position-size/">Position size</a><a href="/tools/pip-value/">Pip value</a><a href="/tools/pivot-points/">Pivot points</a><a href="/tools/gain-loss/">Gain &amp; loss</a><a href="/tools/risk-reward/">Risk / reward</a><a href="/tools/currency-converter/">Currency converter</a><a href="/tools/currency-correlation/">Currency correlation</a><a href="/tools/market-hours/">Market hours</a><a href="/tools/risk-on-risk-off/">Risk appetite worksheet</a><a href="/tools/regulators/">Regulator directory</a></div></details><a href="/articles/">Articles</a><a href="/analysis/">Analysis</a><a href="/news/">News</a><a href="/economic-calendar/">Calendar</a><a href="/community/">Community</a><a href="/premium/">Premium</a></nav></header>
+
+<div class="ticker" aria-hidden="true">
+ <div class="wrap">
+ <span>MARKET <b>XAUUSD, GOLD</b></span>
+ <span>FOCUS <b>CAPITAL PROTECTION &middot; DISCIPLINE</b></span>
+ <span>SIGNALS <b>POSTED LIVE ON TELEGRAM</b></span>
+ <span>JOURNAL <b>KEEP THE PAPER TRAIL</b></span>
+ </div>
+</div>
+
+<section class="hero">
+ <div class="wrap">
+ <div>
+  <p class="eyebrow fade">The exit that looks free, and quietly is not</p>
+ <h1 class="fade d1">When to Move Stop Loss <span class="q">to Break Even</span></h1>
+ <p class="standfirst fade d2">Moving the stop to entry makes some losers free and hands back some winners for nothing. Whether that exchange pays is not a matter of nerve, it is one threshold you can derive and then measure against your own journal.</p>
+ <div class="byline fade d3">
+ <div>By <b>Rex</b> &nbsp;&middot;&nbsp; Operations &nbsp;&middot;&nbsp; 11 min read</div>
+ <div class="updated" data-seo="updated">Last updated: <time datetime="2026-12-27">27 December 2026</time></div>
+ </div>
+ </div>
+ </div>
+ <figure class="portrait fade d2" style="margin:0">
+ <img src="avatar.jpg" alt="REX Trading Signal logo" width="260" height="260">
+ <figcaption class="cap"><b>Rex</b> &middot; @REXTradingSignal &middot; 11.9K followers</figcaption>
+ </figure>
+ </div>
+</section>
+
+<article class="article">
+ <div class="wrap"><div class="body">
+<p class="big">The trade is green, the feeling is relief, and the hand reaches for the stop. <strong>When to move stop loss to break even</strong> is probably the most frequently answered question in trading and one of the least often answered with arithmetic. The usual replies are a number someone liked, 1R or 2R, or a structure someone trusts. Both skip the actual trade off. Moving the stop to entry makes some of your losers free, and it also hands back some of your winners for nothing. Whether that exchange is profitable is not a matter of discipline or nerve. It is a single percentage, it is specific to your method, and your own journal already contains it.</p>
+
+<aside class="cta-top" style="border:1px solid rgba(199,147,49,.35);border-left:3px solid #c79331;border-radius:6px;background:#faf3e2;padding:14px 18px;margin:22px 0;color:#2a2418;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:.95rem;line-height:1.6"><strong>Running your trading like a business?</strong> Get the free <a href="/business-plan/?nguon=when-to-move-stop-loss-to-break-even">one-page trading business plan</a>. Judging a signal service as a business cost? <a href="/premium/?nguon=when-to-move-stop-loss-to-break-even">See the VIP room's prices and terms</a>.<br><small>Signals are education, not personal financial advice. Leveraged trading carries a high risk of loss.</small></aside>
+
+<h2>What moving the stop actually changes</h2>
+
+<p>A break-even stop does not reduce your risk on the trade you are in. The risk you took is already spent at the moment of entry. What the break-even stop does is change the outcome of a particular group of trades: the ones that go your way far enough for you to move the stop, then come back and touch entry.</p>
+
+<p>Every trade you take falls into one of three buckets once a break-even policy is in place.</p>
+
+<ul>
+<li>It reaches your target without first retracing to entry. Outcome: plus one target.</li>
+<li>It retraces to entry after you moved the stop. Outcome: zero, usually called a scratch, meaning a trade closed at neither a profit nor a loss.</li>
+<li>It loses before you ever got far enough to move the stop. Outcome: minus one unit of risk.</li>
+</ul>
+
+<p>The second bucket is the only one the policy touches, and that is the key to the whole problem. Without the break-even stop, those trades would have gone on to do one of two things: eventually reach the target, or fall back and hit the original stop. Moving the stop converts all of them into zeroes. Some of those zeroes replace a win, which costs you. Some replace a full loss, which saves you.</p>
+
+<p>So the question is not "is a break-even stop good". The question is what proportion of the trades that retrace to entry would have recovered. Call that proportion <em>v</em>. Everything turns on it.</p>
+
+<h2>The number that decides when to move stop loss to break even</h2>
+
+<p>Write the two policies out and subtract. One term first: expectancy here means the average result per trade, measured in units of the risk you took, so an expectancy of plus 0.2R means the average trade returns a fifth of what it risked. Let <em>R</em> be your target in multiples of initial risk, so a 2R target means you are trying to make twice what you are risking. Let <em>a</em> be the share of trades that reach target without retracing, <em>b</em> the share that retrace to the moved stop, and <em>c</em> the share that lose outright.</p>
+
+<p>With the break-even stop, expectancy is <em>a</em> multiplied by <em>R</em>, minus <em>c</em>. The <em>b</em> group contributes nothing.</p>
+
+<p>Without it, the <em>b</em> group splits: a fraction <em>v</em> of them eventually win, the rest take the full loss. Expectancy becomes (<em>a</em> + <em>bv</em>)<em>R</em> minus the whole quantity [<em>c</em> + <em>b</em>(1 &minus; <em>v</em>)], where the square brackets matter: the losses subtracted are the outright losers plus the share of the retraced group that would have hit the original stop.</p>
+
+<p>Subtract the second from the first and almost everything cancels. The difference is <em>b</em> multiplied by the quantity one minus <em>v</em>, minus <em>vR</em>. Since <em>b</em> is positive, the break-even stop improves expectancy exactly when:</p>
+
+<p style="font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,monospace;background:#f8e9e4;padding:14px 18px;border-radius:6px;font-size:1.02rem"><strong>v &lt; 1 / (1 + R)</strong></p>
+
+<p>That is the whole answer, and notice what is not in it. Your win rate is not in it, in the sense that it is not a sufficient statistic for this decision: no value of <em>a</em>, <em>b</em> or <em>c</em> moves the threshold. The size of <em>b</em> is not in it. How often trades retrace does not change whether the policy pays, only how much the decision matters. The threshold depends on one thing, your target in R, and it is compared against one measurable thing, the recovery rate of trades that come back to entry.</p>
+
+<p>Put numbers to it and it becomes a rule you can actually hold in your head:</p>
+
+<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:.95rem">
+<thead><tr style="border-bottom:2px solid rgba(163,27,32,.3);text-align:left">
+<th style="padding:8px 10px">Your target</th><th style="padding:8px 10px">Threshold 1/(1+R)</th><th style="padding:8px 10px">Moving the stop pays only if</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid rgba(163,27,32,.18)"><td style="padding:8px 10px">1R</td><td style="padding:8px 10px">50.0%</td><td style="padding:8px 10px">fewer than half of retraced trades would have recovered</td></tr>
+<tr style="border-bottom:1px solid rgba(163,27,32,.18)"><td style="padding:8px 10px">1.5R</td><td style="padding:8px 10px">40.0%</td><td style="padding:8px 10px">fewer than two in five</td></tr>
+<tr style="border-bottom:1px solid rgba(163,27,32,.18)"><td style="padding:8px 10px">2R</td><td style="padding:8px 10px">33.3%</td><td style="padding:8px 10px">fewer than one in three</td></tr>
+<tr style="border-bottom:1px solid rgba(163,27,32,.18)"><td style="padding:8px 10px">3R</td><td style="padding:8px 10px">25.0%</td><td style="padding:8px 10px">fewer than one in four</td></tr>
+<tr><td style="padding:8px 10px">4R</td><td style="padding:8px 10px">20.0%</td><td style="padding:8px 10px">fewer than one in five</td></tr>
+</tbody></table>
+
+<figure><img src="/assets/hero/when-to-move-stop-loss-to-break-even-chart.png" alt="When to move stop loss to break even, chart of the break-even threshold showing the maximum recovery rate of retraced trades at which the policy still pays, for targets of 1R, 1.5R, 2R, 3R and 4R" style="width:100%;height:auto;border-radius:6px" loading="lazy"><figcaption>When to move stop loss to break even: the threshold recovery rate falls as the target rises, because a bigger target means each forfeited winner costs more.</figcaption></figure>
+
+<p>The direction is the uncomfortable part. The bigger your target, the harder it is to justify a break-even stop. A trader chasing 4R is forfeiting four units every time a recovering trade gets scratched, so the policy has to be catching losers at least four times as often to break even. That is the opposite of the common instinct, which is to protect the big ambitious trade most carefully.</p>
+
+<p>I ran the same setup as a simulation to check the algebra rather than trust it: four hundred thousand trades at a 2R target, with thirty per cent reaching target cleanly, twenty-five per cent retracing and forty-five per cent losing outright. At a recovery rate of twenty per cent the break-even policy returned plus 0.152R per trade against plus 0.053R for holding the stop. At fifty per cent it returned plus 0.149R against plus 0.275R, a clear loss. At one third the two came out level to within four thousandths of an R. The closed form says the tie sits exactly at one third for a 2R target, and it does.</p>
+
+<h2>How to measure your own v, in about an hour</h2>
+
+<p>This is the part that converts an argument into a number, and it needs nothing but your records.</p>
+
+<p>Pull your last fifty to one hundred trades in one setup. Do not mix setups, because the recovery shape is a property of the method. For each trade, mark where price went after entry, specifically whether it ever travelled far enough that you would have moved the stop under the policy you are testing, and then whether it came back to entry before reaching target.</p>
+
+<p>That gives you the <em>b</em> group. Now the crucial step, and the one that takes the hour: for each trade in that group, look at what happened afterwards on the chart, ignoring what you actually did. Did price subsequently reach your target, or did it continue to where your original stop was? The share that reached target is your <em>v</em>.</p>
+
+<p>Compare it against the threshold for your target size. If <em>v</em> sits below the line, a break-even stop pays for that setup. If it sits above, the policy is quietly costing you, and the amount it costs scales with how often your trades retrace.</p>
+
+<p>Two practical notes. Costs belong in the calculation: spread, commission and any financing mean that a stop placed exactly at entry is slightly worse than free, so the realistic version sits a little above entry on a long and a little below on a short. And the arithmetic above excludes those costs entirely, which makes it the optimistic case for the policy, so a stop placed exactly at entry is not actually free. Costs tip a marginal case against moving.</p>
+
+<p>Where this belongs is written down, not remembered. The <a href="/one-page-trading-business-plan-template.html">one page trading business plan</a> is where a rule like this lives, next to the risk ceiling it is supposed to protect. And if you want the mirror of this decision, <a href="/when-to-close-a-losing-trade.html">when to close a losing trade</a> runs the same style of arithmetic on the other end of the trade, cutting a loser early rather than protecting a winner. The two together are most of an exit policy.</p>
+
+<h2>Why it feels right even when it is wrong</h2>
+
+<p>There is a reason this policy is so popular, and it is not that traders have all measured their <em>v</em>.</p>
+
+<p>Terrance Odean examined the trading records of 10,000 accounts at a large discount brokerage and documented what is now called the disposition effect: a strong preference for realising winners rather than losers. The paper is in The Journal of Finance, 1998, and I verified its DOI through the Crossref API rather than quoting from memory. It found the pattern was not explained by rebalancing, by the trading costs of low priced stocks, or by subsequent performance.</p>
+
+<p>A break-even stop is the disposition effect wearing a risk management uniform. It guarantees that a winning trade cannot become a losing one, which is precisely the outcome the bias is most desperate to avoid. That is why it feels responsible. It may well be responsible. But the feeling arrives whether or not the arithmetic supports it, which is exactly why the arithmetic is worth doing.</p>
+
+<p>The honest version of the bias is this: scratching a trade feels like nothing happened, and it is the only exit that costs you without appearing on the loss column. A business does not get to treat an invisible cost as a zero.</p>
+
+<h2>What readers actually say about this</h2>
+
+<p>Roughly 12 messages in my inbox cluster around this exact decision, which is a keyword count across one channel rather than a survey of anybody. The wording below is as written, with anything identifying removed.</p>
+
+<p>One reader asked the question that this whole article exists to answer: "Do you think it's wrong to move my stop loss to breakeven after I hit TP1 or TP2?" (TP1 and TP2 being a first and second take-profit level) Another described the policy as a reflex rather than a decision: "Once a trade does go my way I usually move my stop loss to prevent a losing trade." A third reported the exact outcome the <em>b</em> group is made of: "After the market started ranging, I moved my stop to breakeven, and eventually got stopped out at BE." And a fourth named the execution problem that sits underneath all of it: "You say secure some profits like hit 50 pips then you close 50 per cent of your positions and move stop loss to break even, I don't know how to do that, I can manually do it but it's taking way too long."</p>
+
+<p>Read those together and a pattern shows up. Nobody is asking whether the policy pays. Everybody is asking how and when to execute it. The question had been settled before it was examined, which is how most expensive habits survive.</p>
+
+<p>It was visible in the channel over Christmas too. Members were posting partial profit-taking and stops moved to entry through the holiday sessions, which are thinly traded. A thin session is where retracement to entry is most likely and least informative, which makes it the worst possible week to let a reflex decide.</p>
+
+<h2>What to do with this, concretely</h2>
+
+<p>Three steps, in order.</p>
+
+<p><strong>One, write down your target in R and read the threshold off the list above.</strong> That is the number your method has to beat, and it takes thirty seconds.</p>
+
+<p><strong>Two, measure <em>v</em> on fifty trades in one setup.</strong> Not an estimate from memory, which the disposition effect is actively distorting. Count them.</p>
+
+<p><strong>Three, make it a written rule for that setup and leave it alone for a quarter.</strong> Either "move to entry plus costs once price reaches X" or "do not move the stop", chosen by the comparison rather than by how the last trade went. A policy that changes after every scratch is not a policy.</p>
+
+<p>If <em>v</em> comes out close to the threshold, the most useful conclusion is that this decision is not where your edge is, and you can stop spending attention on it. That is a real result too. The traders who get hurt by this question are not the ones who choose wrongly, they are the ones who choose differently every time, and no <a href="/what-is-a-good-expectancy-ratio-in-trading.html">expectancy ratio</a> survives a rule that keeps changing.</p>
+
+<div style="background:#faf3e2;border:1px solid rgba(199,147,49,.35);border-left:4px solid #c79331;border-radius:8px;padding:22px 24px;margin:34px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"><div style="font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9a6f1e;margin-bottom:8px">Free gold survival sheet</div><p style="margin:0 0 14px;color:#2a2418;font-size:1rem;line-height:1.55">Get the free one page trading business plan, the single sheet that sets your risk ceiling, your costs and your controls before the next trade rather than after it. One email, no spam, unsubscribe anytime.</p><a href="/business-plan/" style="display:inline-block;background:#c79331;color:#1c1710;text-decoration:none;font-weight:700;font-size:.9rem;padding:11px 22px;border-radius:4px">Get the free business plan &rarr;</a></div>
+
+<h2>Frequently asked questions</h2>
+
+<h3>When should I move my stop loss to break even?</h3>
+
+<p>The arithmetic favours it only when the recovery rate of your retraced trades sits below one divided by one plus your target in R. For a 2R target that threshold is 33.3 per cent, so the policy pays if fewer than a third of the trades that come back to entry would have gone on to reach target. For a 1R target it is 50 per cent and for a 4R target it is 20 per cent. The commonly quoted triggers, move at 1R or move at 2R, describe how far price should travel first, which is a different question and does not tell you whether to move at all. Measure the recovery rate on one setup and the choice stops being a matter of opinion.</p>
+
+<h3>Does moving a stop to break even reduce my risk?</h3>
+
+<p>Not on the trade you are in, which is the most common misunderstanding here. The risk was fixed when you entered and the money was committed then. What the break-even stop changes is the outcome of a specific group of trades, those that travel in your favour far enough for you to move the stop and then return to entry. It turns every one of them into a zero. Some of those zeroes would have been wins and some would have been losses, and the exchange is only profitable if the losses outnumber the wins by enough to cover the size of your target.</p>
+
+<h3>Is it better to move the stop or take partial profit?</h3>
+
+<p>They solve different problems and can be combined, which is what most of the people asking are actually doing. Taking partial profit realises a portion of the position and reduces the remaining exposure. Moving the stop to entry changes the floor on the whole remaining position without realising anything. The arithmetic in this article applies to the stop movement specifically, and it applies separately to whatever is left on after a partial exit. A common combination is closing part at a fixed distance and moving the stop on the remainder, in which case the threshold test applies to that remainder.</p>
+
+<h3>Why does a bigger target make a break-even stop worse?</h3>
+
+<p>Because the cost of each forfeited winner scales with the target while the saving on each avoided loser does not. Scratching a trade that would have reached 4R costs four units of risk. Scratching one that would have hit the stop saves one. So a 4R method needs to be catching at least four losers for every winner it gives up, which means the recovery rate has to be below 20 per cent. At a 1R target the exchange is one for one and the threshold is 50 per cent. This runs against the instinct to protect ambitious trades most carefully, and the instinct is the thing that is wrong.</p>
+
+<h3>How many trades do I need to measure this properly?</h3>
+
+<p>Fifty to one hundred in a single setup is enough to see the shape, and more is better. The reason the sample has to be in one setup is that the recovery rate is a property of the method and of the conditions it is traded in, so mixing an anticipatory entry with a confirmed breakout entry produces an average that describes neither. Be aware the estimate is noisy: with a <em>b</em> group of twenty trades, a measured recovery rate of 30 per cent could comfortably be 20 or 40 in reality. If your number lands close to the threshold, treat that as a signal that this decision does not matter much for you, rather than as a mandate to switch.</p>
+
+<h2>Where REX Trading Signal fits</h2>
+
+<p>REX Trading Signal is free to read and stays free. The work here is to treat an account like a business, which means exit rules get written down before the trade rather than argued about during it. There is a free one page business plan linked above and a Telegram channel where this material gets discussed as it comes up. There is nothing to buy to follow along, and no promise attached to any of it.</p>
+
+<p>Assumptions and sources, stated so you can check every figure. The published figures are these. From Odean, Are Investors Reluctant to Realize Their Losses?, The Journal of Finance, 1998, DOI 10.1111/0022-1082.00072, verified through the Crossref API: trading records for 10,000 accounts at a large discount brokerage house, a strong preference for realising winners rather than losers, and the finding that the behaviour was not explained by rebalancing, by the trading costs of low priced stocks, or by subsequent performance. From the Financial Conduct Authority policy statement PS19/18, first published 1 July 2019: that its rules limit retail leverage to between 30:1 and 2:1 depending on the volatility of the underlying asset, and require firms to close positions when net equity falls to 50 per cent of the margin requirement.</p>
+
+<p>Everything else is my own arithmetic, and the division matters. The threshold <em>v</em> less than one over one plus <em>R</em> is derived in the article from two expectancy expressions, and the derivation is shown rather than asserted so you can check it. The threshold values of 50.0, 40.0, 33.3, 25.0 and 20.0 per cent are that formula evaluated at targets of 1, 1.5, 2, 3 and 4R. The simulation figures come from 400,000 simulated trades at a 2R target with a equal to 0.30, b equal to 0.25 and c equal to 0.45, giving plus 0.152R against plus 0.053R at a 20 per cent recovery rate, plus 0.149R against plus 0.275R at 50 per cent, and a tie at one third. Those proportions are inputs to a worked example, not measurements of any real account and not a claim that any method achieves them.</p>
+
+<p>The largest thing it leaves out is not an assumption but an objective. This measures expectancy only, and expectancy is not the sole thing a trading business cares about. A break-even stop also reduces the variance of results and shortens drawdowns, and for an account that is constrained by how much swing it can survive rather than by its average return, that can be worth paying for above the threshold. The arithmetic here tells you the price of the policy in expectancy. It does not tell you that the price is never worth paying.</p>
+
+<p>What the model leaves out beyond that, and it leaves out plenty. Dealing costs, commission, financing and slippage are excluded throughout, and all of them work against moving the stop, so the real threshold is slightly tighter than the published one. Trades are treated as independent when in practice market conditions cluster. A single fixed target stands in for a distribution of outcomes, and a single retracement level stands in for a decision made at varying distances in real trading. Partial exits are treated separately rather than modelled jointly. The recovery rate is itself an estimate from a finite sample and carries real uncertainty, which matters most when the measured value sits near the threshold. The direction of the conclusion survives all of these, because the exchange between forfeited winners and avoided losers exists under any of them, but the specific percentages belong to the assumptions and not to the world.</p>
+
+<h2>About the author</h2>
+
+<p>Rex writes REX Trading Signal, where the standing position is that an account is a business and deserves the same boring infrastructure any other business gets. To be straight about where this one comes from: the threshold formula is my own derivation from two expectancy expressions, written out in the article so you can follow every step, and checked against a simulation rather than taken on trust. The one published study cited is a peer reviewed paper whose DOI I verified through Crossref rather than remembered, which is a precaution worth taking after getting a citation wrong once. To be straight about the commercial side: REX runs a paid signal room, linked at the top of this page, alongside everything here that is free, and you should read anything written by someone who sells something with that in view. The reader messages quoted are from my own Telegram inbox, anonymised, with wording left as written apart from removing anything identifying. I have no view on whether you personally should move your stops, which is the honest position given that the answer sits in a number only your own journal holds. You can read more <a href="/about.html">about REX Trading Signal here</a>.</p>
+
+<p>External references: <a href="https://doi.org/10.1111/0022-1082.00072" target="_blank" rel="noopener nofollow">Odean, Are Investors Reluctant to Realize Their Losses?, The Journal of Finance, 1998</a> for the disposition effect and the 10,000 account sample, <a href="https://www.fca.org.uk/publication/policy/ps19-18.pdf" target="_blank" rel="noopener nofollow">the FCA policy statement PS19/18, July 2019</a> for the leverage band and the 50 per cent margin close-out rule.</p>
+
+<hr />
+
+<p><em>This article is educational and general in nature. It is not financial advice, and it does not account for your circumstances or your jurisdiction. The percentages in it are arithmetic from clearly stated illustrative assumptions, not measurements of any real account and not projections of what any method will produce. The target sizes, strike rates and retracement proportions used are inputs to a worked example and are not a claim that they are achievable. Nothing here tells you to move, hold or remove the stop on any particular position, and the central argument is that the answer depends on a number you must measure for yourself. Nothing here is a recommendation to buy, sell or avoid any instrument, venue or service, and no entry, stop or target discussed should be treated as a signal. Trading leveraged products carries a substantial risk of loss and most retail accounts lose money.</em></p>
+</div></div>
+</article>
+
+<section class="cta">
+ <div class="wrap">
+ <h2>Decide the exit before the trade, not during it.</h2>
+<p>Follow along on Telegram for the daily record, losing days and cancelled setups included, so you can judge the process instead of a highlight reel.</p>
+ <a class="tg-btn" href="https://t.me/+9ucAvYILgscxNzk1">Follow REX Trading Signal &rarr;</a>
+ <span class="sub">Free to follow. No pressure, no countdown, stay as long as it earns your trust.</span>
+ </div>
+</section>
+
+<section class="more">
+ <div class="wrap">
+ <p class="label">More from the journal</p>
+  <div class="grid3">
+<a class="card" href="/how-to-take-profit-like-a-business.html">
+<span class="tag">Operations</span>
+<h3>How to Take Profit Like a Business</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+<a class="card" href="/is-a-losing-trade-a-business-expense.html">
+<span class="tag">Operations</span>
+<h3>Is a Losing Trade a Business Expense?</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+<a class="card" href="/one-page-trading-business-plan-template.html">
+<span class="tag">Planning</span>
+<h3>The One Page Trading Business Plan</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+</div>
+</section>
+
+<footer>
+ <div class="wrap">
+ <section class="rex-about" aria-label="About REX Trading Signal"><div class="rex-about-inner"><div class="rex-about-head"><a class="rex-about-brand" href="/" translate="no"><img class="rex-about-logo" src="/assets/rex-mark.png" width="104" height="58" alt="REX TRADING SIGNAL" loading="lazy"></a><div class="rex-about-social"><a class="rex-about-social-link" href="https://t.me/+9ucAvYILgscxNzk1" aria-label="REX Trading Signal on Telegram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.04 15.47 8.7 20.2c.48 0 .69-.21.94-.46l2.25-2.15 4.67 3.42c.86.47 1.47.22 1.7-.79l3.08-14.44c.3-1.26-.46-1.76-1.29-1.45L1.9 9.86c-1.23.48-1.21 1.17-.21 1.48l4.6 1.43 10.68-6.73c.5-.33.96-.15.58.18z"/></svg></a><a class="rex-about-social-link" href="https://www.youtube.com/channel/UC1lia30Cj5vfDS3Nv1b-oqA" aria-label="REX Trading Signal on YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.9a3 3 0 0 0-2.12-2.13C19.5 4.25 12 4.25 12 4.25s-7.5 0-9.38.52A3 3 0 0 0 .5 6.9C0 8.79 0 12 0 12s0 3.21.5 5.1a3 3 0 0 0 2.12 2.13c1.88.52 9.38.52 9.38.52s7.5 0 9.38-.52a3 3 0 0 0 2.12-2.13C24 15.21 24 12 24 12s0-3.21-.5-5.1ZM9.6 15.57V8.43L15.82 12 9.6 15.57Z"/></svg></a><a class="rex-about-social-link" href="https://www.instagram.com/rextradingsignalss" aria-label="REX Trading Signal on Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14c-.3.76-.5 1.63-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91a5.88 5.88 0 0 0 1.38 2.13 5.88 5.88 0 0 0 2.13 1.38c.76.3 1.63.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a6.13 6.13 0 0 0 3.51-3.51c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84ZM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4Zm7.85-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44Z"/></svg></a><a class="rex-about-social-link" href="https://www.facebook.com/rextradingsignal" aria-label="REX Trading Signal on Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.12 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a></div></div><p class="rex-about-lead">REX Trading Signal helps new traders run the market like a business instead of a guessing game, in plain words that will not put you to sleep.</p><p class="rex-about-copy">We cover gold, forex and crypto through the numbers any owner would track, costs, risk, written records and a weekly review, in plain language with examples you can copy straight into your own journal. We are also a community of traders who support each other day after day in the market.</p></div></section><p><strong>Risk disclosure.</strong> Trading gold (XAUUSD) and other leveraged products involves substantial risk of loss and is not suitable for every investor. Past performance, including any results shared on this site or on Telegram, does not guarantee future results. Nothing here is financial advice; it is personal experience shared for education. Never trade money you cannot afford to lose.</p>
+ <p class="fine">© 2026 REX Trading Signal · Telegram: @REXTradingSignal · Personal views, for reference only.</p>
+ </div>
+</footer>
+
+<script defer src="/assets/track.js"></script>
+
+<script defer src="/assets/portal.js"></script>
+</body>
+</html>

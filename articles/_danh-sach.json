@@ -1,5 +1,13 @@
 [
  {
+  "url": "/when-to-move-stop-loss-to-break-even.html",
+  "title": "When to Move Stop Loss to Break Even, and the Number That Decides It",
+  "desc": "The break-even stop pays only if fewer than 1/(1+R) of your retraced trades would have recovered. For a 2R target that is 33.3 per cent, and your journal already holds the number.",
+  "date": "2026-12-27",
+  "category": "Operations",
+  "image": "/assets/hero/when-to-move-stop-loss-to-break-even.png"
+ },
+ {
   "url": "/when-to-close-a-losing-trade.html",
   "title": "When to Close a Losing Trade, and the Number That Decides It",
   "desc": "Cutting at half your stop beats holding it only if fewer than 30 per cent of your eventual winners first dip that far. One percentage from your own journal settles it.",
