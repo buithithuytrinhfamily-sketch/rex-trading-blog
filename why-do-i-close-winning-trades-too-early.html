@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script src="/assets/consent.js" data-color="#d62828" data-privacy="/privacy/"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WL6P2VP6P9"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WL6P2VP6P9');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Do I Close Winning Trades Too Early? The Math, REX</title>
+<meta name="description" content="Why do I close winning trades too early? See what the habit costs in plain numbers, how one REX member handles it, and a 10-trade check to do today.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why Do I Close Winning Trades Too Early? The Math">
+<meta property="og:description" content="Why do I close winning trades too early? See what the habit costs in plain numbers, how one REX member handles it, and a 10-trade check to do today.">
+<meta property="og:url" content="https://rextradingsignal.com/why-do-i-close-winning-trades-too-early.html">
+<meta property="og:image" content="https://rextradingsignal.com/assets/hero/why-do-i-close-winning-trades-too-early.png">
+<meta property="og:image:alt" content="Why Do I Close Winning Trades Too Early? The Math">
+<meta name="twitter:image:alt" content="Why Do I Close Winning Trades Too Early? The Math">
+<link rel="canonical" href="https://rextradingsignal.com/why-do-i-close-winning-trades-too-early.html">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+ :root{
+ --paper:#fdf6f2;
+ --sand:#f8e9e4;
+ --sand-2:#f0d6cd;
+ --ink:#23120f;
+ --muted:#85655e;
+ --gold:#d6262c;
+ --gold-deep:#a31b20;
+ --loss:#a3181d;
+ --win:#3f8557;
+ --hairline:rgba(163,27,32,.20);
+ --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ --mono:"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+ }
+ html{scroll-behavior:smooth}
+ body{background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.7;margin:0}
+ a{color:var(--gold-deep);text-decoration:none}
+ a:hover{text-decoration:underline}
+ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+ .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+ .topbar{position:sticky;top:0;z-index:20;background:rgba(35,18,15,.97);backdrop-filter:blur(8px)}
+ .topbar .wrap{display:flex;align-items:center;gap:28px;height:64px}
+ .wordmark{font-family:var(--sans);font-weight:800;font-size:1.05rem;letter-spacing:.22em;color:#faf1ee}
+ .wordmark b{color:var(--gold)}
+ .wordmark:hover{text-decoration:none}
+ nav.menu{display:flex;gap:22px;margin-left:auto;font-family:var(--sans);font-size:.82rem;letter-spacing:.08em}
+ nav.menu a{color:#c9a29b;text-transform:uppercase}
+ nav.menu a[aria-current]{color:#faf1ee}
+ .tg-btn{font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--gold);padding:9px 16px;border-radius:3px;white-space:nowrap}
+ .tg-btn:hover{text-decoration:none;background:var(--gold-deep)}
+ .ticker{border-bottom:1px solid var(--hairline);background:var(--sand);font-family:var(--mono);font-size:.72rem;color:var(--muted);overflow-x:auto;white-space:nowrap}
+ .ticker .wrap{display:flex;gap:34px;padding:8px 24px}
+ .ticker span b{color:var(--ink);font-weight:500}
+ .up{color:var(--win);font-style:normal} .dn{color:var(--loss);font-style:normal}
+ .hero{padding:76px 0 64px;border-bottom:1px solid var(--hairline);
+ background:
+ radial-gradient(900px 480px at 85% 0%, rgba(214,38,44,.12), transparent 62%),
+ radial-gradient(700px 380px at -5% 100%, rgba(214,38,44,.06), transparent 60%),
+ var(--paper);}
+ .hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center}
+ .eyebrow{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 22px}
+ .hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;font-weight:600;margin:0;max-width:19ch;text-wrap:balance}
+ .hero h1 .q{color:var(--gold-deep)}
+ .hero p.standfirst{font-size:1.12rem;color:var(--muted);max-width:52ch;margin:26px 0 0}
+ .byline{display:flex;align-items:center;gap:12px;margin-top:32px;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
+ .byline b{color:var(--ink);font-weight:600}
+ .portrait{justify-self:end;text-align:center}
+ .portrait img{width:260px;height:260px;object-fit:cover;border-radius:50%;border:4px solid #fff;
+ box-shadow:0 0 0 1px var(--hairline),0 18px 44px rgba(163,27,32,.22);display:block;margin:0 auto}
+ .portrait .cap{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:14px}
+ .portrait .cap b{color:var(--ink)}
+ @media (max-width:820px){
+ .hero .wrap{grid-template-columns:1fr;gap:40px}
+ .portrait{justify-self:start;text-align:left}
+ .portrait img{margin:0}
+ }
+ .fade{opacity:0;transform:translateY(14px);animation:rise .7s ease forwards}
+ .fade.d1{animation-delay:.12s}.fade.d2{animation-delay:.24s}.fade.d3{animation-delay:.36s}
+ @keyframes rise{to{opacity:1;transform:none}}
+ @media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}}
+ .rules{border-bottom:1px solid var(--hairline);background:var(--sand)}
+ .rules .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hairline);padding:0}
+ .rule{background:var(--sand);padding:28px 26px}
+ .rule .no{font-family:var(--mono);font-size:.72rem;color:var(--gold-deep);letter-spacing:.14em}
+ .rule h3{font-family:var(--sans);font-size:1rem;font-weight:700;margin:10px 0 8px;letter-spacing:.01em}
+ .rule p{font-size:.92rem;color:var(--muted);margin:0;line-height:1.6}
+ @media (max-width:760px){.rules .wrap{grid-template-columns:1fr}}
+ .article{padding:72px 0 40px}
+ .article .body{max-width:65ch;margin:0 auto}
+ .article h2{font-size:1.5rem;font-weight:600;margin:60px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--hairline);text-wrap:balance}
+ .article h2:first-child{margin-top:0}
+ .article p{margin:0 0 1.15em}
+ .article p.big{font-size:1.16rem}
+ .article strong{color:var(--ink);font-weight:700}
+ .key{color:var(--gold-deep);font-style:normal;font-weight:700}
+ .pull{border-left:3px solid var(--gold);padding:6px 0 6px 24px;margin:34px 0;font-size:1.28rem;line-height:1.5;color:var(--ink);font-weight:500;text-wrap:balance}
+ .article h3{font-family:var(--sans);font-size:1.08rem;font-weight:700;margin:36px 0 10px;letter-spacing:.01em;color:var(--ink)}
+ .article h3 + p{margin-top:0}
+ .article ol,.article ul{margin:0 0 1.15em;padding-left:1.4em}
+ .article li{margin:0 0 .55em;padding-left:.2em}
+ .article li::marker{color:var(--gold-deep)}
+ .article blockquote{border-left:3px solid var(--gold);margin:30px 0;padding:4px 0 4px 22px;font-style:italic;color:var(--ink)}
+ .article figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--sand-2)}
+ .cta{border-top:1px solid var(--hairline);background:
+ radial-gradient(700px 320px at 50% 130%, rgba(214,38,44,.28), transparent 65%), var(--ink);color:#faf1ee}
+ .cta .wrap{padding:72px 24px;text-align:center}
+ .cta h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:600;margin:0 auto 14px;max-width:24ch;text-wrap:balance}
+ .cta p{color:#d4aca6;max-width:46ch;margin:0 auto 30px}
+ .cta .tg-btn{font-size:.9rem;padding:14px 26px}
+ .cta .sub{display:block;font-family:var(--sans);font-size:.76rem;color:#ab837d;margin-top:16px}
+ .more{padding:70px 0;background:var(--paper)}
+ .more .label{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 26px}
+ .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+ .card{background:#fff;border:1px solid var(--sand-2);border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,box-shadow .2s;color:var(--ink)}
+ .card:hover{border-color:var(--gold);box-shadow:0 8px 24px rgba(163,27,32,.10);text-decoration:none}
+ .card .tag{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+ .card .tag.loss{color:var(--loss)} .card .tag.win{color:var(--win)}
+ .card h3{font-size:1.12rem;font-weight:600;margin:0;line-height:1.35;text-wrap:balance}
+ .card p{font-size:.9rem;color:var(--muted);margin:0;line-height:1.6;font-family:var(--sans)}
+ .card .read{margin-top:auto;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep)}
+ @media (max-width:760px){.grid3{grid-template-columns:1fr}}
+ footer{background:var(--ink);color:#d4aca6}
+ footer .wrap{padding:44px 24px;display:grid;gap:18px}
+ footer .brand{font-family:var(--sans);font-weight:800;letter-spacing:.22em;font-size:.9rem;color:#faf1ee}
+ footer .brand b{color:var(--gold)}
+ footer p{font-family:var(--sans);font-size:.76rem;line-height:1.7;max-width:88ch;margin:0}
+ footer p strong{color:#faf1ee}
+ footer .fine{color:#97726b}
+
+ /* Bảng nhỏ xin email trước khi sang Telegram, 07/08/2026 theo yêu cầu chị Trinh. */
+ .tgate{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,10,9,.72)}
+ .tgate[open]{display:flex}
+ .tgate__card{position:relative;width:100%;max-width:430px;background:var(--paper);color:var(--ink);border:1px solid var(--sand-2);border-radius:8px;padding:30px 28px 26px;box-shadow:0 24px 60px rgba(0,0,0,.45);text-align:left}
+ .tgate__x{position:absolute;top:9px;right:11px;width:32px;height:32px;font:400 24px/1 var(--sans);color:var(--muted);background:none;border:0;cursor:pointer;border-radius:4px}
+ .tgate__x:hover{background:var(--sand)}
+ .tgate__k{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 8px}
+ .tgate__h{font-family:var(--serif);font-size:1.28rem;line-height:1.3;font-weight:600;margin:0 0 8px}
+ .tgate__s{font-family:var(--sans);font-size:.86rem;line-height:1.5;color:var(--muted);margin:0 0 18px}
+ .tgate input[type=email]{width:100%;box-sizing:border-box;padding:13px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--sand-2);border-radius:4px;margin:0 0 10px}
+ .tgate input[type=email]:focus{outline:3px solid var(--gold);outline-offset:1px}
+ .tgate button[type=submit]{width:100%;padding:14px 18px;font-family:var(--sans);font-size:.95rem;font-weight:700;color:#fff;background:var(--gold);border:0;border-radius:4px;cursor:pointer}
+ .tgate button[type=submit]:hover{background:var(--gold-deep)}
+ .tgate button[type=submit][disabled]{opacity:.6;cursor:default}
+ .tgate__hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+ .tgate__msg{font-family:var(--sans);font-size:.82rem;margin:10px 0 0;min-height:1em;color:var(--gold-deep)}
+ .tgate__msg.bad{color:var(--loss)}
+ .tgate__note{font-family:var(--sans);font-size:.72rem;line-height:1.55;color:var(--muted);margin:14px 0 0}
+ .tgate__skip{display:block;width:100%;margin:12px 0 0;padding:4px;font-family:var(--sans);font-size:.78rem;color:var(--muted);background:none;border:0;text-decoration:underline;cursor:pointer}
+ .article .body code{overflow-wrap:anywhere;word-break:break-word}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why Do I Close Winning Trades Too Early? The Math", "description": "Why do I close winning trades too early? See what the habit costs in plain numbers, how one REX member handles it, and a 10-trade check to do today.", "image": "https://rextradingsignal.com/assets/hero/why-do-i-close-winning-trades-too-early.png", "author": {"@type": "Person", "name": "Rex", "url": "https://rextradingsignal.com/about.html", "sameAs": ["https://www.youtube.com/@REXTradingSignal1", "https://www.instagram.com/rextradingsignalss", "https://www.facebook.com/rextradingsignal", "https://t.me/s/REXTradingSignal"]}, "publisher": {"@type": "Organization", "name": "REX Trading Signal", "logo": {"@type": "ImageObject", "url": "https://rextradingsignal.com/avatar.jpg"}}, "datePublished": "2026-12-27", "dateModified": "2026-12-27", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://rextradingsignal.com/why-do-i-close-winning-trades-too-early.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rextradingsignal.com/"}, {"@type": "ListItem", "position": 2, "name": "Why Do I Close Winning Trades Too Early? The Math", "item": "https://rextradingsignal.com/why-do-i-close-winning-trades-too-early.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it always wrong to close a winning trade early?", "acceptedAnswer": {"@type": "Answer", "text": "No. If your written plan says to close before a big news release, then closing is following the plan. The problem is closing because of a feeling that was not there when you entered. A good test is to ask if you can point to the line in your plan that told you to get out."}}, {"@type": "Question", "name": "Should I take part of the trade off instead?", "acceptedAnswer": {"@type": "Answer", "text": "Some traders do. They close one part at a first target and leave the rest open. It can make the trade easier to hold, but it also changes your average win, so your break-even number changes too. Plan it before you enter. We wrote about it in how to take profit like a business."}}, {"@type": "Question", "name": "Is moving my stop to break even the same as closing early?", "acceptedAnswer": {"@type": "Answer", "text": "It can be. If price often comes back to your entry before it moves on, a stop at break even will take you out of trades that would have reached your target. It also protects you when the trade fails. Decide the exact point where you move it, write it down, and check it over 20 trades."}}, {"@type": "Question", "name": "What if I cannot leave the trade alone?", "acceptedAnswer": {"@type": "Answer", "text": "Your size may be too big for you, or you may be watching too closely. Try a smaller size, or go back to demo, and see if the urge gets weaker. If trading is hurting your sleep, your bills or the people around you, stop and talk to someone you trust."}}]}</script>
+<link rel="stylesheet" href="/assets/reading.css">
+<link rel="stylesheet" href="/assets/portal.css">
+<link rel="stylesheet" href="/assets/about.css"></head>
+<body>
+
+<header class="portal-header"><div class="portal-shell portal-masthead"><a class="portal-logo" href="/" aria-label="REX Trading Signal home">RE<span>X</span><small>TRADING SIGNAL</small></a><p class="portal-tagline">Learn the process. Protect your capital.</p><div class="portal-actions"><a href="/my-learning/">My learning</a></div></div><div class="portal-shell portal-nav-control"><button class="portal-menu-toggle" aria-controls="rex-primary-nav" aria-expanded="false" hidden>Browse sections <span aria-hidden="true">☰</span></button></div><nav id="rex-primary-nav" class="portal-shell portal-nav" aria-label="Main navigation"><a href="/">Home</a><details><summary>Markets</summary><div class="portal-submenu"><a href="/markets/">Market overview</a><a href="/markets/forex/">Forex snapshot</a><a href="/markets/currency-strength/">Currency strength</a><a href="/markets/volatility/">Currency volatility</a><a href="/markets/movers/">Top movers</a><a href="/markets/heatmap/">Forex heatmap</a><a href="/markets/crypto/">Crypto snapshot</a><a href="/markets/crypto-strength/">Crypto strength</a><a href="/markets/crypto-volatility/">Crypto volatility</a><a href="/markets/crypto-heatmap/">Crypto heatmap</a></div></details><details><summary>Trading</summary><div class="portal-submenu"><a href="/trading/">All trading articles</a><a href="/trading/trade-ideas/">Trade ideas</a><a href="/trading/technical-analysis/">Technical analysis</a><a href="/trading/psychology/">Psychology</a><a href="/trading/systems/">Trading systems</a><a href="/crypto/guides/">Crypto guides</a></div></details><details><summary>Learn Forex</summary><div class="portal-submenu"><a href="/learn/forex/">Forex &amp; gold academy</a><a href="/glossary/">Forex glossary</a><a href="/quizzes/">Forex quizzes</a><a href="/my-learning/">My learning</a></div></details><details><summary>Learn Crypto</summary><div class="portal-submenu"><a href="/learn/crypto/">Crypto academy</a><a href="/crypto/glossary/">Crypto glossary</a><a href="/crypto/quizzes/">Crypto quizzes</a><a href="/crypto/guides/">Crypto guides</a></div></details><details><summary>Tools</summary><div class="portal-submenu"><a href="/tools/">All tools</a><a href="/tools/position-size/">Position size</a><a href="/tools/pip-value/">Pip value</a><a href="/tools/pivot-points/">Pivot points</a><a href="/tools/gain-loss/">Gain &amp; loss</a><a href="/tools/risk-reward/">Risk / reward</a><a href="/tools/currency-converter/">Currency converter</a><a href="/tools/currency-correlation/">Currency correlation</a><a href="/tools/market-hours/">Market hours</a><a href="/tools/risk-on-risk-off/">Risk appetite worksheet</a><a href="/tools/regulators/">Regulator directory</a></div></details><a href="/articles/">Articles</a><a href="/analysis/">Analysis</a><a href="/news/">News</a><a href="/economic-calendar/">Calendar</a><a href="/community/">Community</a><a href="/premium/">Premium</a></nav></header>
+
+<div class="ticker" aria-hidden="true">
+ <div class="wrap">
+ <span>MARKET <b>XAUUSD, GOLD</b></span>
+ <span>FOCUS <b>CAPITAL PROTECTION &middot; DISCIPLINE</b></span>
+ <span>FREE CHECK <b>YOUR LAST 10 TRADES</b></span>
+ <span>JOURNAL <b>KEEP THE PAPER TRAIL</b></span>
+ </div>
+</div>
+
+<section class="hero">
+ <div class="wrap">
+ <div>
+  <p class="eyebrow fade">A member said it on camera</p>
+ <h1 class="fade d1">Why Do I Close Winning Trades <span class="q">Too Early? The Math</span></h1>
+ <p class="standfirst fade d2">Same entries, different exits. See what the habit does to the number of trades you must win, then check your own last 10.</p>
+ <div class="byline fade d3">
+ <div>By <b>Rex</b> &nbsp;&middot;&nbsp; Operations &nbsp;&middot;&nbsp; 7 min read</div>
+ <div class="updated" data-seo="updated">Published and last updated: <time datetime="2026-12-27">27 December 2026</time></div>
+ </div>
+ </div>
+ </div>
+ <figure class="portrait fade d2" style="margin:0">
+ <img src="avatar.jpg" alt="REX Trading Signal logo" width="260" height="260">
+ <figcaption class="cap"><b>Rex</b> &middot; @REXTradingSignal</figcaption>
+ </figure>
+ </div>
+</section>
+
+<article class="article">
+ <div class="wrap"><div class="body">
+<p class="big"><strong>Why do I close winning trades too early?</strong> Often because a small gain in hand feels safer than a bigger one you might lose. Holding a loser is the other side of the same habit, since closing it makes the loss real. Together, the two raise the share of trades you must win just to break even.</p>
+
+<p>Trading gold is high risk and you can lose all the money you deposit. In March 2018 Europe's markets regulator, ESMA, reported that <a href="https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors" target="_blank" rel="noopener nofollow">74 to 89% of retail CFD accounts typically lose money</a>, based on analyses by national regulators. This page is education, not personal financial advice.</p>
+
+<h2>One member said it on camera</h2>
+
+<p>Arek follows the free REX channel. He sent us a video in Polish, and the subtitles are ours. Before he joined, he says, he held on when price ran toward his stop, and he closed much sooner when price moved toward his target. He calls it a very big problem.</p>
+
+<figure style="max-width:340px;margin:28px auto"><video controls playsinline preload="metadata" poster="/assets/video/rex-arek.jpg" width="1080" height="1920" style="width:100%;height:auto;border-radius:10px;display:block"><source src="/assets/video/rex-arek.mp4" type="video/mp4"></video><figcaption>Arek, a REX free channel member, in Polish with English subtitles. Cut for length. Individual experiences are not promises of future results.</figcaption></figure>
+
+<p>Look at what he did there. He gave his losing trades extra time and his winning trades less. He was patient with the wrong ones.</p>
+
+<p>We cut the video for length. He also talks about his results. We left that out, because one person's results tell you nothing about yours.</p>
+
+<h2>Why do I close winning trades too early, even with a plan?</h2>
+
+<p>Often, you close early because an open gain feels like something you already own, so every small pullback feels like a loss. An open loss feels different. While the trade is still open, you can tell yourself it may come back. The plan did not change. The feeling did.</p>
+
+<p>You are not the only one. In 1998 Terrance Odean published <a href="https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/areinvestorsreluctant.pdf" target="_blank" rel="noopener nofollow">a study of 10,000 accounts</a> at a large US discount broker, covering 1987 to 1993. He tested whether investors hold losing investments too long and sell winning ones too soon. The pattern was there. Researchers call it the disposition effect.</p>
+
+<p>Those accounts traded stocks, not gold. So take it as a sign that the habit is common, not as a measure of your own trading. To measure yours, see our guide to <a href="/maximum-favourable-excursion.html">maximum favourable excursion</a>, which shows how far a trade went your way before you got out.</p>
+
+<h2>What does closing winning trades too early cost?</h2>
+
+<p>Closing early raises the number of trades you must win just to stay level. If you risk $20 and close winners at $10, you need about 67% wins to break even. If the same winners close at $20, you need 50%. Your entries can be exactly the same in both cases. Only the exits are different.</p>
+
+<figure><img src="/assets/hero/why-do-i-close-winning-trades-too-early-chart.png" alt="Why do I close winning trades too early: break-even math at $10, $20 and $40 targets" style="width:100%;height:auto;border-radius:6px" loading="lazy"></figure>
+
+<table style="width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.95rem;margin:24px 0"><thead><tr><th style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">You risk</th><th style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">Winners close at</th><th style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">You break even at about</th></tr></thead><tbody><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$20</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$10</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">67% wins</td></tr><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$20</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$15</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">57% wins</td></tr><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$20</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$20</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">50% wins</td></tr><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$20</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$30</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">40% wins</td></tr><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$20</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">$40</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">33% wins</td></tr></tbody></table>
+
+<p>These are break-even numbers from a formula, not REX results and not a forecast. They leave out spread and fees, which make every row a little harder.</p>
+
+<p>The formula is short: risk ÷ (risk + reward). For the first row, 20 ÷ (20 + 10) = 0.67.</p>
+
+<p><strong>Now add the other half of the habit.</strong> Say you move the stop every time, so each loser costs $30. You still close winners at $10. Now you need 30 ÷ (30 + 10), which is 75%.</p>
+
+<p>Here is the same thing over 10 trades. You win 6 and lose 4, which sounds fine:</p>
+
+<ul><li>Winners close at $10, losers cost $20: +$60 and -$80. You are down $20.</li><li>Winners close at $10, losers cost $30: +$60 and -$120. You are down $60.</li></ul>
+
+<p>You were right more often than wrong, and the account still went down. That is why counting wins alone can fool you.</p>
+
+<p><strong>This is not a reason to pick a far target.</strong> A farther target is hit less often, so a $40 plan can lose money too. The point is to know which number your plan needs, and then not change it halfway through the trade. You can try your own numbers in the <a href="/tools/risk-reward/">risk and reward tool</a>.</p>
+
+<h2>What Arek does now</h2>
+
+<p>He sets the position with a fixed stop and a fixed target, then he does not change them in between. If price goes to the target, he leaves it. If it goes to the stop, he leaves that too. The decision is made before the trade, not during it.</p>
+
+<p>It is a simple rule, and it has limits. Price can jump past a stop, so a real loss can be bigger than planned. Leaving a trade alone also does not turn a weak idea into a good one. What it does is let you test one plan, instead of a new plan every five minutes.</p>
+
+<p>That matters for learning. If you change the exit on every trade, your last 20 trades tell you about 20 different plans. If you keep the exit, they tell you about one.</p>
+
+<h2>How do you stop closing trades early?</h2>
+
+<p>Start by counting, not by trying harder. Take your last 10 closed trades, compare the exit you planned with the exit you took, and mark each one kept or changed. Then find the reason that shows up most and write one rule for it. One rule you keep is worth more than ten you forget.</p>
+
+<p><strong>The 10-trade check takes about 15 minutes:</strong></p>
+
+<ol><li>Write the stop and target you planned before you entered.</li><li>Write the price where you really got out.</li><li>Mark the trade <strong>kept</strong> if you followed the plan, <strong>changed</strong> if you did not. If there was no written plan, mark it <strong>no plan</strong>. That is an answer too.</li><li>For every changed trade, write one word for the reason: fear, hope, boredom or news.</li><li>Count the changed ones, then circle the word that shows up most.</li></ol>
+
+<p><strong>Here is a made-up example of a finished count.</strong> Out of 10 trades, 5 are kept, 4 are changed and 1 has no plan. Of the 4 changed trades, 3 say fear and 1 says boredom. So the habit to work on first is closing out of fear, not finding a better entry. The rule to test is the first one in the table below. Leave the boredom trade for later, because two new rules at once make it hard to see which one helped. And the trade with no plan gives you a second job: write the stop and target down before you enter.</p>
+
+<p><strong>Now turn that word into one rule.</strong> Here are some examples to start from:</p>
+
+<table style="width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.95rem;margin:24px 0"><thead><tr><th style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">Your word</th><th style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">A rule to test</th></tr></thead><tbody><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">Fear</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">If I want to close early, I wait for the current candle to close first</td></tr><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">Hope</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">I may move my stop closer, never further away</td></tr><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">Boredom</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">I set the trade, set an alert, and leave the chart</td></tr><tr><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">News</td><td style="padding:10px 12px;border-bottom:1px solid var(--sand-2);text-align:left">I decide before I enter if I will hold through the release</td></tr></tbody></table>
+
+<p>Test the rule on a demo account before you use it with money. After 10 more trades, do the count again. Our <a href="/trading-rules-checklist.html">trading rules checklist</a> can help you write the rule down.</p>
+
+<p>If the urge is still strong, look at your size. A trade that is too big for you is hard to leave alone, whatever the rule says. A smaller size makes the same plan easier to follow.</p>
+
+<h2>Questions traders ask</h2>
+
+<h3>Is it always wrong to close a winning trade early?</h3>
+<p>No. If your written plan says to close before a big news release, then closing is following the plan. The problem is closing because of a feeling that was not there when you entered. A good test is to ask if you can point to the line in your plan that told you to get out.</p>
+
+<h3>Should I take part of the trade off instead?</h3>
+<p>Some traders do. They close one part at a first target and leave the rest open. It can make the trade easier to hold, but it also changes your average win, so your break-even number changes too. Plan it before you enter. We wrote about it in <a href="/how-to-take-profit-like-a-business.html">how to take profit like a business</a>.</p>
+
+<h3>Is moving my stop to break even the same as closing early?</h3>
+<p>It can be. If price often comes back to your entry before it moves on, a stop at break even will take you out of trades that would have reached your target. It also protects you when the trade fails. Decide the exact point where you move it, write it down, and check it over 20 trades.</p>
+
+<h3>What if I cannot leave the trade alone?</h3>
+<p>Your size may be too big for you, or you may be watching too closely. Try a smaller size, or go back to demo, and see if the urge gets weaker. If trading is hurting your sleep, your bills or the people around you, stop and talk to someone you trust.</p>
+
+<h2>One thing to do today</h2>
+
+<p>Do the 10-trade check before your next trade. Then look at one number: how many did you change?</p>
+
+<p>REX is a trading channel that treats trading like a business. If you want to follow along, start with the free channel and keep your own 10-trade count beside it.</p>
+
+<p><em>REX sells paid signals and also runs a free channel, so we benefit if you like this page. Arek agreed to share his video. He got no payment or gift for it. Individual experiences are not promises of future results. See our <a href="/risk-disclosure/">risk disclosure</a>.</em></p>
+</div></div>
+</article>
+
+<section class="more">
+ <div class="wrap">
+ <p class="label">More from the journal</p>
+  <div class="grid3">
+<a class="card" href="/maximum-favourable-excursion.html">
+<span class="tag">Measurement</span>
+<h3>Maximum Favourable Excursion</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+<a class="card" href="/trading-rules-checklist.html">
+<span class="tag">Rules</span>
+<h3>The Trading Rules Checklist</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+<a class="card" href="/how-to-take-profit-like-a-business.html">
+<span class="tag">Operations</span>
+<h3>How to Take Profit Like a Business</h3>
+<span class="read">Read the article &rarr;</span>
+</a>
+</div>
+</section>
+
+<footer>
+ <div class="wrap">
+ <section class="rex-about" aria-label="About REX Trading Signal"><div class="rex-about-inner"><div class="rex-about-head"><a class="rex-about-brand" href="/" translate="no"><img class="rex-about-logo" src="/assets/rex-mark.png" width="104" height="58" alt="REX TRADING SIGNAL" loading="lazy"></a><div class="rex-about-social"><a class="rex-about-social-link" href="https://t.me/+9ucAvYILgscxNzk1" aria-label="REX Trading Signal on Telegram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.04 15.47 8.7 20.2c.48 0 .69-.21.94-.46l2.25-2.15 4.67 3.42c.86.47 1.47.22 1.7-.79l3.08-14.44c.3-1.26-.46-1.76-1.29-1.45L1.9 9.86c-1.23.48-1.21 1.17-.21 1.48l4.6 1.43 10.68-6.73c.5-.33.96-.15.58.18z"/></svg></a><a class="rex-about-social-link" href="https://www.youtube.com/channel/UCqwjPkS27s3TZf0ruMZQSHw" aria-label="REX Trading Signal on YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.9a3 3 0 0 0-2.12-2.13C19.5 4.25 12 4.25 12 4.25s-7.5 0-9.38.52A3 3 0 0 0 .5 6.9C0 8.79 0 12 0 12s0 3.21.5 5.1a3 3 0 0 0 2.12 2.13c1.88.52 9.38.52 9.38.52s7.5 0 9.38-.52a3 3 0 0 0 2.12-2.13C24 15.21 24 12 24 12s0-3.21-.5-5.1ZM9.6 15.57V8.43L15.82 12 9.6 15.57Z"/></svg></a><a class="rex-about-social-link" href="https://www.instagram.com/rextradingsignalss" aria-label="REX Trading Signal on Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14c-.3.76-.5 1.63-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91a5.88 5.88 0 0 0 1.38 2.13 5.88 5.88 0 0 0 2.13 1.38c.76.3 1.63.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a6.13 6.13 0 0 0 3.51-3.51c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84ZM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4Zm7.85-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44Z"/></svg></a><a class="rex-about-social-link" href="https://www.facebook.com/rextradingsignal" aria-label="REX Trading Signal on Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.12 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a></div></div><p class="rex-about-lead">REX Trading Signal helps new traders run the market like a business instead of a guessing game, in plain words that will not put you to sleep.</p><p class="rex-about-copy">We cover gold, forex and crypto through the numbers any owner would track, costs, risk, written records and a weekly review, in plain language with examples you can copy straight into your own journal. We are also a community of traders who support each other day after day in the market.</p></div></section><p><strong>Risk disclosure.</strong> Trading gold (XAUUSD) and other leveraged products involves substantial risk of loss and is not suitable for every investor. Past performance, including any results shared on this site or on Telegram, does not guarantee future results. Nothing here is financial advice; it is personal experience shared for education. Never trade money you cannot afford to lose.</p>
+ <p class="fine">© 2026 REX Trading Signal · Telegram: @REXTradingSignal · Personal views, for reference only.</p>
+ </div>
+</footer>
+
+<script defer src="/assets/track.js"></script>
+
+<script defer src="/assets/portal.js"></script>
+</body>
+</html>

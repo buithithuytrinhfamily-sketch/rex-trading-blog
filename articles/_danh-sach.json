@@ -1,5 +1,13 @@
 [
  {
+  "url": "/why-do-i-close-winning-trades-too-early.html",
+  "title": "Why Do I Close Winning Trades Too Early? The Math",
+  "desc": "If you risk $20 and close winners at $10, you need about 67% wins to break even. See what the habit costs, then check your own last 10 trades.",
+  "date": "2026-12-27",
+  "category": "Psychology",
+  "image": "/assets/hero/why-do-i-close-winning-trades-too-early.png"
+ },
+ {
   "url": "/when-to-move-stop-loss-to-break-even.html",
   "title": "When to Move Stop Loss to Break Even, and the Number That Decides It",
   "desc": "The break-even stop pays only if fewer than 1/(1+R) of your retraced trades would have recovered. For a 2R target that is 33.3 per cent, and your journal already holds the number.",
