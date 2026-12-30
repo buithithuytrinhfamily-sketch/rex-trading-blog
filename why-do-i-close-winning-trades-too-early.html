@@ -199,7 +199,7 @@
 
 <p>Arek follows the free REX channel. He sent us a video in Polish, and the subtitles are ours. Before he joined, he says, he held on when price ran toward his stop, and he closed much sooner when price moved toward his target. He calls it a very big problem.</p>
 
-<figure style="max-width:340px;margin:28px auto"><video controls playsinline preload="metadata" poster="/assets/video/rex-arek.jpg" width="1080" height="1920" style="width:100%;height:auto;border-radius:10px;display:block"><source src="/assets/video/rex-arek.mp4" type="video/mp4"></video><figcaption>Arek, a REX free channel member, in Polish with English subtitles. Cut for length. Individual experiences are not promises of future results.</figcaption></figure>
+<figure style="max-width:340px;margin:28px auto"><video controlsList="nodownload noremoteplayback" disablePictureInPicture controls playsinline preload="metadata" poster="/assets/video/rex-arek.jpg" width="1080" height="1920" style="width:100%;height:auto;border-radius:10px;display:block"><source src="/assets/video/rex-arek.mp4" type="video/mp4"></video><figcaption>Arek, a REX free channel member, in Polish with English subtitles. Cut for length. Individual experiences are not promises of future results.</figcaption></figure>
 
 <p>Look at what he did there. He gave his losing trades extra time and his winning trades less. He was patient with the wrong ones.</p>
 
@@ -317,5 +317,5 @@
 <script defer src="/assets/track.js"></script>
 
 <script defer src="/assets/portal.js"></script>
-</body>
+<script>document.addEventListener("contextmenu",function(e){if(e.target.closest&&e.target.closest("video"))e.preventDefault()});</script></body>
 </html>
