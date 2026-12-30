@@ -11,7 +11,7 @@
     var terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     var n = 0;
     Array.from(list.children).forEach(function (li) {
-      var text = li.getAttribute('data-k') || li.textContent.toLowerCase();
+      var text = (li.getAttribute('data-k') || '') + ' ' + li.textContent.toLowerCase();
       var hit = terms.every(function (term) { return text.indexOf(term) !== -1; });
       li.hidden = !hit;
       if (hit) n++;
@@ -50,7 +50,7 @@
           a.appendChild(p);
         }
         li.appendChild(a);
-        li.setAttribute('data-k', a.textContent.toLowerCase());
+        li.setAttribute('data-k', (a.textContent + ' ' + (card.dataset.seo || '')).toLowerCase());
         known.set(url.pathname, li);
       }
       if (ordered.indexOf(li) === -1) ordered.push(li);
