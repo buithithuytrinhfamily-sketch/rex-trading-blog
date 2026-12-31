@@ -10,3 +10,4 @@ test('pivot variants use their documented formulas',()=>{const c=m.pivot(110,90,
 test('long and short risk reward validate direction',()=>{near(m.reward(100,95,110,'long').ratio,2);near(m.reward(100,105,90,'short').ratio,2);assert.throws(()=>m.reward(100,105,110,'long'));});
 test('correlation uses aligned returns and rejects constants',()=>{const a=m.returns([100,102,101,106]);near(m.correlation(a,a),1);near(m.correlation(a,a.map(x=>-x)),-1);assert.throws(()=>m.correlation([0,0,0],[1,2,3]));assert.throws(()=>m.correlation([1,2,3],[1,2]));});
 test('sample volatility is not population or annual volatility',()=>near(m.stdev([.01,.02,.03]),.01));
+test('exact lot steps are not rounded down one step too far',()=>{for(let k=1;k<=5000;k++)near(m.position(k*1000,1,10,100,1,.01,0).lots,k/100);});

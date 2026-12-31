@@ -15,7 +15,7 @@
     if(riskPercent>100) throw new Error('Risk percentage must not exceed 100.');
     distance=number(distance,'Stop distance'); contract=number(contract,'Contract size');rate=number(rate,'Conversion rate');step=number(step,'Lot step');costs=number(costs,'Costs per lot',true);
     const budget=equity*riskPercent/100, perLot=distance*contract*rate+costs;
-    const lots=Math.floor((budget/perLot+Number.EPSILON)/step)*step;
+    const lots=Math.floor(budget/perLot/step+1e-9)*step;
     return {budget, lots:Number(lots.toFixed(8)), plannedLoss:lots*perLot, units:lots*contract};
   }
   function pip(pipSize, units, lots, rate) { return number(pipSize,'Pip size')*number(units,'Units per lot')*number(lots,'Lots')*number(rate,'Conversion rate'); }
